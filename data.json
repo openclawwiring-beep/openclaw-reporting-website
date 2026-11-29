@@ -1,5 +1,5 @@
 {
-  "generated_at": "Sunday, November 29 2026  03:31 PT",
+  "generated_at": "Sunday, November 29 2026  11:57 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,30 +35,38 @@
   },
   "crypto": {
     "BTC": {
-      "price": 58749,
-      "change_pct": -0.78
+      "price": 60416,
+      "change_pct": 1.86
     },
     "ETH": {
-      "price": 1625.15,
-      "change_pct": -1.29
+      "price": 1666.81,
+      "change_pct": 1.27
     },
     "SOL": {
-      "price": 69.89,
-      "change_pct": -1.26
+      "price": 72.2,
+      "change_pct": 2.47
     },
     "BNB": {
-      "price": 543.72,
-      "change_pct": -0.99
+      "price": 557.95,
+      "change_pct": 1.4
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "AI data center boom strains construction labor across the U.S."
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
     },
     {
       "source": "CNBC",
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months"
+      "title": "Voting underway in Spain\u2019s election that could pull Madrid closer to Trump\u2019s Washington"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?"
     }
   ]
 }
