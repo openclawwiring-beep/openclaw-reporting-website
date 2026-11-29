@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, November 28 2026  18:49 PT",
+  "generated_at": "Sunday, November 29 2026  03:31 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,34 +21,34 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3639.6,
-      "change_pct": 0.53
+      "price": 3668.5,
+      "change_pct": 1.33
     },
     "Oil (WTI)": {
       "price": 83.08,
       "change_pct": -1.59
     },
     "Silver": {
-      "price": 43.17,
-      "change_pct": 2.57
+      "price": 43.7,
+      "change_pct": 3.84
     }
   },
   "crypto": {
     "BTC": {
-      "price": 59287,
-      "change_pct": -1.03
+      "price": 58749,
+      "change_pct": -0.78
     },
     "ETH": {
-      "price": 1643.79,
-      "change_pct": -1.13
+      "price": 1625.15,
+      "change_pct": -1.29
     },
     "SOL": {
-      "price": 70.39,
-      "change_pct": -1.71
+      "price": 69.89,
+      "change_pct": -1.26
     },
     "BNB": {
-      "price": 550.29,
-      "change_pct": -0.78
+      "price": 543.72,
+      "change_pct": -0.99
     }
   },
   "headlines": [
@@ -59,14 +59,6 @@
     {
       "source": "CNBC",
       "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "\u2018I\u2019ve been a stay-at-home mom\u2019: I\u2019m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I\u2019m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?"
     }
   ]
 }
