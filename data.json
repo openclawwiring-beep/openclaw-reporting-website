@@ -1,6 +1,6 @@
 {
-  "generated_at": "Sunday, November 29 2026  17:51 PT",
-  "market_status": "Friday close \u2014 market closed",
+  "generated_at": "Monday, November 30 2026  03:05 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
       "price": 7297.49,
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3700.0,
-      "change_pct": 0.86
+      "price": 3689.1,
+      "change_pct": -0.31
     },
     "Oil (WTI)": {
-      "price": 83.24,
-      "change_pct": 0.24
+      "price": 83.99,
+      "change_pct": -0.13
     },
     "Silver": {
-      "price": 44.28,
-      "change_pct": 1.32
+      "price": 44.33,
+      "change_pct": -0.58
     }
   },
   "crypto": {
     "BTC": {
-      "price": 59968,
-      "change_pct": 1.27
+      "price": 59632,
+      "change_pct": 1.53
     },
     "ETH": {
-      "price": 1655.63,
-      "change_pct": 0.86
+      "price": 1663.72,
+      "change_pct": 2.38
     },
     "SOL": {
-      "price": 71.29,
-      "change_pct": 1.25
+      "price": 71.59,
+      "change_pct": 2.53
     },
     "BNB": {
-      "price": 554.35,
-      "change_pct": 0.53
+      "price": 552.34,
+      "change_pct": 1.55
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week\u2019s bounce: Live updates"
+      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting"
     },
     {
       "source": "CNBC",
-      "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump\u2019s Washington"
+      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride"
     },
     {
       "source": "MarketWatch",
-      "title": "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?"
+      "title": "My husband, 60, maintains his dad\u2019s house. His sister lives there for free. Can we evict her when their father dies?"
     },
     {
       "source": "MarketWatch",
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?"
+      "title": "Miley Cyrus got married in Frank Sinatra\u2019s former Palm Springs home, and it\u2019s a vacation rental"
     }
   ]
 }
