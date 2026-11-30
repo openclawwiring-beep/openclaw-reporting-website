@@ -1,5 +1,5 @@
 {
-  "generated_at": "Sunday, November 29 2026  11:57 PT",
+  "generated_at": "Sunday, November 29 2026  17:51 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,44 +21,44 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3668.5,
-      "change_pct": 1.33
+      "price": 3700.0,
+      "change_pct": 0.86
     },
     "Oil (WTI)": {
-      "price": 83.08,
-      "change_pct": -1.59
+      "price": 83.24,
+      "change_pct": 0.24
     },
     "Silver": {
-      "price": 43.7,
-      "change_pct": 3.84
+      "price": 44.28,
+      "change_pct": 1.32
     }
   },
   "crypto": {
     "BTC": {
-      "price": 60416,
-      "change_pct": 1.86
-    },
-    "ETH": {
-      "price": 1666.81,
+      "price": 59968,
       "change_pct": 1.27
     },
+    "ETH": {
+      "price": 1655.63,
+      "change_pct": 0.86
+    },
     "SOL": {
-      "price": 72.2,
-      "change_pct": 2.47
+      "price": 71.29,
+      "change_pct": 1.25
     },
     "BNB": {
-      "price": 557.95,
-      "change_pct": 1.4
+      "price": 554.35,
+      "change_pct": 0.53
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
+      "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week\u2019s bounce: Live updates"
     },
     {
       "source": "CNBC",
-      "title": "Voting underway in Spain\u2019s election that could pull Madrid closer to Trump\u2019s Washington"
+      "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump\u2019s Washington"
     },
     {
       "source": "MarketWatch",
