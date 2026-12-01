@@ -1,72 +1,72 @@
 {
-  "generated_at": "Monday, November 30 2026  16:14 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Tuesday, December 01 2026  08:26 PT",
+  "market_status": "Live \u2014 as of 11:26 ET",
   "stocks": {
     "S&P 500": {
-      "price": 7344.73,
-      "change_pct": 0.65
+      "price": 7396.23,
+      "change_pct": 0.79
     },
     "Nasdaq": {
-      "price": 24479.21,
-      "change_pct": 1.45
+      "price": 24716.64,
+      "change_pct": 1.04
     },
     "Dow Jones": {
-      "price": 50823.73,
-      "change_pct": 0.1
+      "price": 50991.55,
+      "change_pct": 0.38
     },
     "Russell 2000": {
-      "price": 2751.26,
-      "change_pct": 0.03
+      "price": 2766.99,
+      "change_pct": 0.55
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3644.1,
-      "change_pct": -1.53
+      "price": 3623.8,
+      "change_pct": -1.22
     },
     "Oil (WTI)": {
-      "price": 82.46,
-      "change_pct": -1.95
+      "price": 86.34,
+      "change_pct": 3.08
     },
     "Silver": {
-      "price": 43.13,
-      "change_pct": -3.29
+      "price": 43.38,
+      "change_pct": -1.03
     }
   },
   "crypto": {
     "BTC": {
-      "price": 59423,
-      "change_pct": -1.03
+      "price": 60790,
+      "change_pct": 2.83
     },
     "ETH": {
-      "price": 1659.01,
-      "change_pct": 0.08
+      "price": 1689.75,
+      "change_pct": 3.06
     },
     "SOL": {
-      "price": 72.29,
-      "change_pct": 1.15
+      "price": 73.23,
+      "change_pct": 3.15
     },
     "BNB": {
-      "price": 553.1,
-      "change_pct": -0.54
+      "price": 561.84,
+      "change_pct": 1.67
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview"
+      "title": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy"
     },
     {
       "source": "CNBC",
-      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses"
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation"
     },
     {
       "source": "MarketWatch",
-      "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
+      "title": "Don\u2019t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000"
     },
     {
       "source": "MarketWatch",
-      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq."
+      "title": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen."
     }
   ]
 }
