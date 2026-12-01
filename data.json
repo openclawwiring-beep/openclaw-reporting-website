@@ -1,72 +1,72 @@
 {
-  "generated_at": "Monday, November 30 2026  03:05 PT",
+  "generated_at": "Monday, November 30 2026  16:14 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7297.49,
-      "change_pct": 1.6
+      "price": 7344.73,
+      "change_pct": 0.65
     },
     "Nasdaq": {
-      "price": 24129.5,
-      "change_pct": 2.33
+      "price": 24479.21,
+      "change_pct": 1.45
     },
     "Dow Jones": {
-      "price": 50774.94,
-      "change_pct": 1.18
+      "price": 50823.73,
+      "change_pct": 0.1
     },
     "Russell 2000": {
-      "price": 2750.3,
-      "change_pct": 1.73
+      "price": 2751.26,
+      "change_pct": 0.03
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3689.1,
-      "change_pct": -0.31
+      "price": 3644.1,
+      "change_pct": -1.53
     },
     "Oil (WTI)": {
-      "price": 83.99,
-      "change_pct": -0.13
+      "price": 82.46,
+      "change_pct": -1.95
     },
     "Silver": {
-      "price": 44.33,
-      "change_pct": -0.58
+      "price": 43.13,
+      "change_pct": -3.29
     }
   },
   "crypto": {
     "BTC": {
-      "price": 59632,
-      "change_pct": 1.53
+      "price": 59423,
+      "change_pct": -1.03
     },
     "ETH": {
-      "price": 1663.72,
-      "change_pct": 2.38
+      "price": 1659.01,
+      "change_pct": 0.08
     },
     "SOL": {
-      "price": 71.59,
-      "change_pct": 2.53
+      "price": 72.29,
+      "change_pct": 1.15
     },
     "BNB": {
-      "price": 552.34,
-      "change_pct": 1.55
+      "price": 553.1,
+      "change_pct": -0.54
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting"
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview"
     },
     {
       "source": "CNBC",
-      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride"
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses"
     },
     {
       "source": "MarketWatch",
-      "title": "My husband, 60, maintains his dad\u2019s house. His sister lives there for free. Can we evict her when their father dies?"
+      "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
     },
     {
       "source": "MarketWatch",
-      "title": "Miley Cyrus got married in Frank Sinatra\u2019s former Palm Springs home, and it\u2019s a vacation rental"
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq."
     }
   ]
 }
