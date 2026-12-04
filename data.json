@@ -1,72 +1,72 @@
 {
-  "generated_at": "Thursday, December 03 2026  08:45 PT",
-  "market_status": "Live \u2014 as of 11:45 ET",
+  "generated_at": "Friday, December 04 2026  01:05 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7408.78,
-      "change_pct": 0.08
+      "price": 7405.98,
+      "change_pct": 0.05
     },
     "Nasdaq": {
-      "price": 24813.08,
-      "change_pct": 0.49
+      "price": 24773.02,
+      "change_pct": 0.33
     },
     "Dow Jones": {
-      "price": 51132.81,
-      "change_pct": -0.26
+      "price": 51156.87,
+      "change_pct": -0.21
     },
     "Russell 2000": {
-      "price": 2774.0,
-      "change_pct": -0.25
+      "price": 2778.7,
+      "change_pct": -0.09
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3771.4,
-      "change_pct": 2.54
+      "price": 3662.7,
+      "change_pct": -1.38
     },
     "Oil (WTI)": {
-      "price": 85.46,
-      "change_pct": -1.66
+      "price": 83.05,
+      "change_pct": -0.72
     },
     "Silver": {
-      "price": 46.51,
-      "change_pct": 1.96
+      "price": 43.44,
+      "change_pct": -2.75
     }
   },
   "crypto": {
     "BTC": {
-      "price": 54426,
-      "change_pct": -8.84
+      "price": 51035,
+      "change_pct": -8.55
     },
     "ETH": {
-      "price": 1619.68,
-      "change_pct": -2.99
+      "price": 1549.03,
+      "change_pct": -1.16
     },
     "SOL": {
-      "price": 68.74,
-      "change_pct": -4.79
+      "price": 66.94,
+      "change_pct": 0.41
     },
     "BNB": {
-      "price": 525.94,
-      "change_pct": -6.64
+      "price": 499.26,
+      "change_pct": -6.33
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates"
+      "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates"
     },
     {
       "source": "CNBC",
-      "title": "Bitcoin drops 8% as quantum security worries grow"
+      "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing"
     },
     {
       "source": "MarketWatch",
-      "title": "Why Big Tech\u2019s encryption warning sent bitcoin down over 10%"
+      "title": "Nvidia\u2019s stock is \u2018attractive,\u2019 and SK Hynix isn\u2019t headed for the collapse markets are pricing in, says early AI investor"
     },
     {
       "source": "MarketWatch",
-      "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers"
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut"
     }
   ]
 }
