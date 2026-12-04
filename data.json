@@ -1,72 +1,72 @@
 {
-  "generated_at": "Friday, December 04 2026  01:05 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Friday, December 04 2026  10:15 PT",
+  "market_status": "Live \u2014 as of 13:15 ET",
   "stocks": {
     "S&P 500": {
-      "price": 7405.98,
-      "change_pct": 0.05
+      "price": 7297.13,
+      "change_pct": -1.48
     },
     "Nasdaq": {
-      "price": 24773.02,
-      "change_pct": 0.33
+      "price": 24165.79,
+      "change_pct": -2.48
     },
     "Dow Jones": {
-      "price": 51156.87,
-      "change_pct": -0.21
+      "price": 50909.83,
+      "change_pct": -0.49
     },
     "Russell 2000": {
-      "price": 2778.7,
-      "change_pct": -0.09
+      "price": 2780.39,
+      "change_pct": 0.05
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3662.7,
-      "change_pct": -1.38
+      "price": 3784.6,
+      "change_pct": 2.35
     },
     "Oil (WTI)": {
-      "price": 83.05,
-      "change_pct": -0.72
+      "price": 82.82,
+      "change_pct": -0.9
     },
     "Silver": {
-      "price": 43.44,
-      "change_pct": -2.75
+      "price": 46.16,
+      "change_pct": 3.95
     }
   },
   "crypto": {
     "BTC": {
-      "price": 51035,
-      "change_pct": -8.55
+      "price": 49746,
+      "change_pct": -4.31
     },
     "ETH": {
-      "price": 1549.03,
-      "change_pct": -1.16
+      "price": 1544.65,
+      "change_pct": -2.61
     },
     "SOL": {
-      "price": 66.94,
-      "change_pct": 0.41
+      "price": 63.34,
+      "change_pct": -5.45
     },
     "BNB": {
-      "price": 499.26,
-      "change_pct": -6.33
+      "price": 485.07,
+      "change_pct": -4.69
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates"
+      "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates"
     },
     {
       "source": "CNBC",
-      "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing"
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed"
     },
     {
       "source": "MarketWatch",
-      "title": "Nvidia\u2019s stock is \u2018attractive,\u2019 and SK Hynix isn\u2019t headed for the collapse markets are pricing in, says early AI investor"
+      "title": "The U.S. proposed a definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda."
     },
     {
       "source": "MarketWatch",
-      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut"
+      "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?"
     }
   ]
 }
