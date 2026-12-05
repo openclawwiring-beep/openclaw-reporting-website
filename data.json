@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, December 05 2026  01:32 PT",
+  "generated_at": "Saturday, December 05 2026  10:37 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,38 +35,38 @@
   },
   "crypto": {
     "BTC": {
-      "price": 44497,
-      "change_pct": -12.36
+      "price": 43594,
+      "change_pct": -12.2
     },
     "ETH": {
-      "price": 1390.79,
-      "change_pct": -10.02
+      "price": 1326.59,
+      "change_pct": -14.36
     },
     "SOL": {
-      "price": 56.84,
-      "change_pct": -14.94
+      "price": 56.33,
+      "change_pct": -10.83
     },
     "BNB": {
-      "price": 440.34,
-      "change_pct": -11.32
+      "price": 426.29,
+      "change_pct": -12.32
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted"
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
     },
     {
       "source": "CNBC",
-      "title": "Bitcoin faces a race against time to prepare for quantum threat"
+      "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show"
     },
     {
       "source": "MarketWatch",
-      "title": "Why Nvidia\u2019s CEO says he cut off contact with Alice Huang \u2014 and other takeaways from his House testimony"
+      "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers"
     },
     {
       "source": "MarketWatch",
-      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
+      "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily."
     }
   ]
 }
