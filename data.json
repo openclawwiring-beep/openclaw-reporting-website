@@ -1,5 +1,5 @@
 {
-  "generated_at": "Sunday, December 06 2026  00:32 PT",
+  "generated_at": "Sunday, December 06 2026  09:39 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,38 +35,38 @@
   },
   "crypto": {
     "BTC": {
-      "price": 43897,
-      "change_pct": -2.39
+      "price": 46555,
+      "change_pct": 4.94
     },
     "ETH": {
-      "price": 1396.07,
-      "change_pct": -0.78
+      "price": 1442.34,
+      "change_pct": 5.81
     },
     "SOL": {
-      "price": 59.07,
-      "change_pct": 2.65
+      "price": 61.94,
+      "change_pct": 9.06
     },
     "BNB": {
-      "price": 437.78,
-      "change_pct": -1.54
+      "price": 460.32,
+      "change_pct": 6.87
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge"
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
     },
     {
       "source": "CNBC",
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
+      "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms"
     },
     {
       "source": "MarketWatch",
-      "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers"
+      "title": "Don\u2019t sleep on the stock market today. Trading will go on for 23 hours."
     },
     {
       "source": "MarketWatch",
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+      "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable."
     }
   ]
 }
