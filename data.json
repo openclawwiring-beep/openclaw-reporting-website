@@ -1,5 +1,5 @@
 {
-  "generated_at": "Sunday, December 06 2026  09:39 PT",
+  "generated_at": "Sunday, December 06 2026  15:56 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,34 +21,34 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3783.3,
-      "change_pct": 2.32
+      "price": 3836.9,
+      "change_pct": 1.42
     },
     "Oil (WTI)": {
-      "price": 83.15,
-      "change_pct": -0.5
+      "price": 83.08,
+      "change_pct": -0.08
     },
     "Silver": {
-      "price": 46.12,
-      "change_pct": 3.87
+      "price": 46.99,
+      "change_pct": 1.88
     }
   },
   "crypto": {
     "BTC": {
-      "price": 46555,
-      "change_pct": 4.94
+      "price": 46420,
+      "change_pct": 8.06
     },
     "ETH": {
-      "price": 1442.34,
-      "change_pct": 5.81
+      "price": 1432.63,
+      "change_pct": 8.04
     },
     "SOL": {
-      "price": 61.94,
-      "change_pct": 9.06
+      "price": 61.23,
+      "change_pct": 8.52
     },
     "BNB": {
-      "price": 460.32,
-      "change_pct": 6.87
+      "price": 457.91,
+      "change_pct": 8.03
     }
   },
   "headlines": [
@@ -59,14 +59,6 @@
     {
       "source": "CNBC",
       "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Don\u2019t sleep on the stock market today. Trading will go on for 23 hours."
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable."
     }
   ]
 }
