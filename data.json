@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, December 05 2026  10:37 PT",
+  "generated_at": "Saturday, December 05 2026  16:46 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,30 +35,30 @@
   },
   "crypto": {
     "BTC": {
-      "price": 43594,
-      "change_pct": -12.2
+      "price": 43244,
+      "change_pct": -2.85
     },
     "ETH": {
-      "price": 1326.59,
-      "change_pct": -14.36
+      "price": 1337.66,
+      "change_pct": -4.76
     },
     "SOL": {
-      "price": 56.33,
-      "change_pct": -10.83
+      "price": 57.36,
+      "change_pct": 1.31
     },
     "BNB": {
-      "price": 426.29,
-      "change_pct": -12.32
+      "price": 428.39,
+      "change_pct": -0.26
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
+      "title": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge"
     },
     {
       "source": "CNBC",
-      "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show"
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
     },
     {
       "source": "MarketWatch",
@@ -66,7 +66,7 @@
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily."
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
     }
   ]
 }
