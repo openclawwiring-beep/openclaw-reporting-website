@@ -1,72 +1,72 @@
 {
-  "generated_at": "Tuesday, December 08 2026  20:15 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Wednesday, December 09 2026  10:14 PT",
+  "market_status": "Live \u2014 as of 13:14 ET",
   "stocks": {
     "S&P 500": {
-      "price": 7257.08,
-      "change_pct": 0.48
+      "price": 7239.03,
+      "change_pct": -0.24
     },
     "Nasdaq": {
-      "price": 24026.11,
-      "change_pct": 0.84
+      "price": 23992.11,
+      "change_pct": -0.11
     },
     "Dow Jones": {
-      "price": 50738.8,
-      "change_pct": 0.62
+      "price": 50624.7,
+      "change_pct": -0.22
     },
     "Russell 2000": {
-      "price": 2716.49,
-      "change_pct": -0.34
+      "price": 2722.73,
+      "change_pct": 0.23
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3802.9,
-      "change_pct": 0.09
+      "price": 3806.2,
+      "change_pct": 0.0
     },
     "Oil (WTI)": {
-      "price": 82.42,
-      "change_pct": 1.46
+      "price": 82.24,
+      "change_pct": -0.28
     },
     "Silver": {
-      "price": 45.51,
-      "change_pct": -0.99
+      "price": 45.99,
+      "change_pct": 0.86
     }
   },
   "crypto": {
     "BTC": {
-      "price": 47478,
-      "change_pct": 0.95
+      "price": 50852,
+      "change_pct": 6.89
     },
     "ETH": {
-      "price": 1422.65,
-      "change_pct": -1.11
+      "price": 1510.62,
+      "change_pct": 4.77
     },
     "SOL": {
-      "price": 59.63,
-      "change_pct": 0.52
+      "price": 62.13,
+      "change_pct": 2.15
     },
     "BNB": {
-      "price": 445.13,
-      "change_pct": -0.8
+      "price": 460.63,
+      "change_pct": 2.85
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts"
+      "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus"
     },
     {
       "source": "CNBC",
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
+      "title": "Nvidia prioritized growth over governance. Now it's paying the price"
     },
     {
       "source": "MarketWatch",
-      "title": "How to stop money anxiety from ruining your holidays"
+      "title": "The AI buildout is proving lucrative for SpaceX \u2014 and it shows no signs of slowing down"
     },
     {
       "source": "MarketWatch",
-      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
+      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break."
     }
   ]
 }
