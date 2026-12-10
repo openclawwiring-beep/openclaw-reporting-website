@@ -1,72 +1,72 @@
 {
-  "generated_at": "Wednesday, December 09 2026  10:14 PT",
-  "market_status": "Live \u2014 as of 13:14 ET",
+  "generated_at": "Wednesday, December 09 2026  23:48 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7239.03,
-      "change_pct": -0.24
+      "price": 7258.07,
+      "change_pct": 0.02
     },
     "Nasdaq": {
-      "price": 23992.11,
-      "change_pct": -0.11
+      "price": 24063.38,
+      "change_pct": 0.18
     },
     "Dow Jones": {
-      "price": 50624.7,
-      "change_pct": -0.22
+      "price": 50735.17,
+      "change_pct": -0.0
     },
     "Russell 2000": {
-      "price": 2722.73,
-      "change_pct": 0.23
+      "price": 2734.86,
+      "change_pct": 0.67
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3806.2,
-      "change_pct": 0.0
+      "price": 3798.2,
+      "change_pct": -0.21
     },
     "Oil (WTI)": {
-      "price": 82.24,
-      "change_pct": -0.28
+      "price": 81.88,
+      "change_pct": 0.24
     },
     "Silver": {
-      "price": 45.99,
-      "change_pct": 0.86
+      "price": 45.44,
+      "change_pct": -0.68
     }
   },
   "crypto": {
     "BTC": {
-      "price": 50852,
-      "change_pct": 6.89
+      "price": 48522,
+      "change_pct": 0.61
     },
     "ETH": {
-      "price": 1510.62,
-      "change_pct": 4.77
+      "price": 1484.07,
+      "change_pct": 3.23
     },
     "SOL": {
-      "price": 62.13,
-      "change_pct": 2.15
+      "price": 60.72,
+      "change_pct": 0.71
     },
     "BNB": {
-      "price": 460.63,
-      "change_pct": 2.85
+      "price": 450.33,
+      "change_pct": 0.11
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus"
+      "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates"
     },
     {
       "source": "CNBC",
-      "title": "Nvidia prioritized growth over governance. Now it's paying the price"
+      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?"
     },
     {
       "source": "MarketWatch",
-      "title": "The AI buildout is proving lucrative for SpaceX \u2014 and it shows no signs of slowing down"
+      "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
     },
     {
       "source": "MarketWatch",
-      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break."
+      "title": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?"
     }
   ]
 }
