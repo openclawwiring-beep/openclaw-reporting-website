@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, December 12 2026  00:35 PT",
+  "generated_at": "Saturday, December 12 2026  16:53 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,38 +35,38 @@
   },
   "crypto": {
     "BTC": {
-      "price": 47459,
-      "change_pct": 1.6
+      "price": 47722,
+      "change_pct": 1.17
     },
     "ETH": {
-      "price": 1459.65,
-      "change_pct": 0.95
+      "price": 1463.45,
+      "change_pct": 0.81
     },
     "SOL": {
-      "price": 57.73,
-      "change_pct": 0.87
+      "price": 57.36,
+      "change_pct": -0.16
     },
     "BNB": {
-      "price": 448.59,
-      "change_pct": 1.92
+      "price": 451.34,
+      "change_pct": 0.95
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens"
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit"
     },
     {
       "source": "CNBC",
-      "title": "Senate passes funding bill, averting government shutdown with hours to spare"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you."
+      "title": "Trump signs funding bill to avoid government shutdown"
     },
     {
       "source": "MarketWatch",
       "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
     }
   ]
 }
