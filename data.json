@@ -1,6 +1,6 @@
 {
-  "generated_at": "Sunday, December 13 2026  06:09 PT",
-  "market_status": "Friday close \u2014 market closed",
+  "generated_at": "Sunday, December 13 2026  21:13 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
       "price": 7066.17,
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3743.7,
-      "change_pct": 1.94
+      "price": 3725.6,
+      "change_pct": -0.18
     },
     "Oil (WTI)": {
-      "price": 77.2,
-      "change_pct": -3.27
+      "price": 78.01,
+      "change_pct": 0.33
     },
     "Silver": {
-      "price": 43.68,
-      "change_pct": 2.19
+      "price": 43.41,
+      "change_pct": -0.29
     }
   },
   "crypto": {
     "BTC": {
-      "price": 47817,
-      "change_pct": -0.17
+      "price": 47271,
+      "change_pct": -2.34
     },
     "ETH": {
-      "price": 1480.06,
-      "change_pct": 0.7
+      "price": 1473.16,
+      "change_pct": -0.88
     },
     "SOL": {
-      "price": 57.36,
-      "change_pct": -1.25
+      "price": 57.87,
+      "change_pct": -0.75
     },
     "BNB": {
-      "price": 450.9,
-      "change_pct": -0.02
+      "price": 445.69,
+      "change_pct": -2.38
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows"
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran"
     },
     {
       "source": "CNBC",
-      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it\u2019s already happening."
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage"
     },
     {
       "source": "MarketWatch",
       "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it."
     }
   ]
 }
