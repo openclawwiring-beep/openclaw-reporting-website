@@ -1,64 +1,72 @@
 {
-  "generated_at": "Monday, December 14 2026  15:07 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Tuesday, December 15 2026  08:55 PT",
+  "market_status": "Live \u2014 as of 11:55 ET",
   "stocks": {
     "S&P 500": {
-      "price": 6984.58,
-      "change_pct": -1.14
+      "price": 6960.86,
+      "change_pct": -0.34
     },
     "Nasdaq": {
-      "price": 23308.75,
-      "change_pct": -1.17
+      "price": 23388.77,
+      "change_pct": 0.35
     },
     "Dow Jones": {
-      "price": 48499.55,
-      "change_pct": -1.01
+      "price": 48018.46,
+      "change_pct": -0.99
     },
     "Russell 2000": {
-      "price": 2620.58,
-      "change_pct": -0.98
+      "price": 2610.77,
+      "change_pct": -0.39
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3686.5,
-      "change_pct": -0.95
+      "price": 3714.3,
+      "change_pct": -0.28
     },
     "Oil (WTI)": {
-      "price": 77.31,
-      "change_pct": -0.83
+      "price": 75.85,
+      "change_pct": -2.48
     },
     "Silver": {
-      "price": 42.03,
-      "change_pct": -2.99
+      "price": 42.97,
+      "change_pct": 0.69
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45267,
-      "change_pct": -5.5
+      "price": 44992,
+      "change_pct": -3.59
     },
     "ETH": {
-      "price": 1372.64,
-      "change_pct": -7.08
+      "price": 1386.01,
+      "change_pct": -3.82
     },
     "SOL": {
-      "price": 55.18,
-      "change_pct": -4.42
+      "price": 55.56,
+      "change_pct": -2.18
     },
     "BNB": {
-      "price": 432.29,
-      "change_pct": -4.22
+      "price": 431.55,
+      "change_pct": -2.68
     }
   },
   "headlines": [
     {
-      "source": "MarketWatch",
-      "title": "A new Social Security proposal would raise taxes \u2014 but also benefits for the \u2018most vulnerable\u2019"
+      "source": "CNBC",
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%"
+    },
+    {
+      "source": "CNBC",
+      "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December"
     },
     {
       "source": "MarketWatch",
-      "title": "Why this stock-market correction still hasn\u2019t hit bottom"
+      "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why."
+    },
+    {
+      "source": "MarketWatch",
+      "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?"
     }
   ]
 }
