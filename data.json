@@ -1,72 +1,72 @@
 {
-  "generated_at": "Tuesday, December 15 2026  23:52 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Wednesday, December 16 2026  10:39 PT",
+  "market_status": "Live \u2014 as of 13:39 ET",
   "stocks": {
     "S&P 500": {
-      "price": 6893.46,
-      "change_pct": -1.3
+      "price": 6949.0,
+      "change_pct": 0.8
     },
     "Nasdaq": {
-      "price": 23106.43,
-      "change_pct": -0.86
+      "price": 23330.88,
+      "change_pct": 0.96
     },
     "Dow Jones": {
-      "price": 47713.51,
-      "change_pct": -1.62
+      "price": 47887.29,
+      "change_pct": 0.35
     },
     "Russell 2000": {
-      "price": 2585.55,
-      "change_pct": -1.36
+      "price": 2595.47,
+      "change_pct": 0.4
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3698.7,
-      "change_pct": -0.28
+      "price": 3638.8,
+      "change_pct": -1.9
     },
     "Oil (WTI)": {
-      "price": 76.48,
-      "change_pct": -0.08
+      "price": 78.3,
+      "change_pct": 2.3
     },
     "Silver": {
-      "price": 42.65,
-      "change_pct": -0.5
+      "price": 41.79,
+      "change_pct": -2.5
     }
   },
   "crypto": {
     "BTC": {
-      "price": 44348,
-      "change_pct": 0.25
+      "price": 42763,
+      "change_pct": -5.69
     },
     "ETH": {
-      "price": 1392.66,
-      "change_pct": 1.77
+      "price": 1323.59,
+      "change_pct": -5.66
     },
     "SOL": {
-      "price": 55.52,
-      "change_pct": 0.66
+      "price": 53.27,
+      "change_pct": -4.65
     },
     "BNB": {
-      "price": 431.34,
-      "change_pct": 2.31
+      "price": 418.55,
+      "change_pct": -3.93
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say"
+      "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low"
     },
     {
       "source": "CNBC",
-      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says"
+      "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry"
     },
     {
       "source": "MarketWatch",
-      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?"
+      "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity."
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?"
+      "title": "Don\u2019t blame your doctor for being burned out and distracted. Take these steps instead to make sure you\u2019re heard."
     }
   ]
 }
