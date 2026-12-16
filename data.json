@@ -1,68 +1,68 @@
 {
-  "generated_at": "Tuesday, December 15 2026  08:55 PT",
-  "market_status": "Live \u2014 as of 11:55 ET",
+  "generated_at": "Tuesday, December 15 2026  23:52 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 6960.86,
-      "change_pct": -0.34
+      "price": 6893.46,
+      "change_pct": -1.3
     },
     "Nasdaq": {
-      "price": 23388.77,
-      "change_pct": 0.35
+      "price": 23106.43,
+      "change_pct": -0.86
     },
     "Dow Jones": {
-      "price": 48018.46,
-      "change_pct": -0.99
+      "price": 47713.51,
+      "change_pct": -1.62
     },
     "Russell 2000": {
-      "price": 2610.77,
-      "change_pct": -0.39
+      "price": 2585.55,
+      "change_pct": -1.36
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3714.3,
+      "price": 3698.7,
       "change_pct": -0.28
     },
     "Oil (WTI)": {
-      "price": 75.85,
-      "change_pct": -2.48
+      "price": 76.48,
+      "change_pct": -0.08
     },
     "Silver": {
-      "price": 42.97,
-      "change_pct": 0.69
+      "price": 42.65,
+      "change_pct": -0.5
     }
   },
   "crypto": {
     "BTC": {
-      "price": 44992,
-      "change_pct": -3.59
+      "price": 44348,
+      "change_pct": 0.25
     },
     "ETH": {
-      "price": 1386.01,
-      "change_pct": -3.82
+      "price": 1392.66,
+      "change_pct": 1.77
     },
     "SOL": {
-      "price": 55.56,
-      "change_pct": -2.18
+      "price": 55.52,
+      "change_pct": 0.66
     },
     "BNB": {
-      "price": 431.55,
-      "change_pct": -2.68
+      "price": 431.34,
+      "change_pct": 2.31
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%"
+      "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say"
     },
     {
       "source": "CNBC",
-      "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December"
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says"
     },
     {
       "source": "MarketWatch",
-      "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why."
+      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?"
     },
     {
       "source": "MarketWatch",
