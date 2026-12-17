@@ -1,72 +1,72 @@
 {
-  "generated_at": "Wednesday, December 16 2026  10:39 PT",
-  "market_status": "Live \u2014 as of 13:39 ET",
+  "generated_at": "Wednesday, December 16 2026  16:44 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 6949.0,
-      "change_pct": 0.8
+      "price": 6893.46,
+      "change_pct": -0.0
     },
     "Nasdaq": {
-      "price": 23330.88,
-      "change_pct": 0.96
+      "price": 23448.5,
+      "change_pct": 1.47
     },
     "Dow Jones": {
-      "price": 47887.29,
-      "change_pct": 0.35
+      "price": 47916.42,
+      "change_pct": 0.41
     },
     "Russell 2000": {
-      "price": 2595.47,
-      "change_pct": 0.4
+      "price": 2606.77,
+      "change_pct": 0.84
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3638.8,
-      "change_pct": -1.9
+      "price": 3681.7,
+      "change_pct": -0.74
     },
     "Oil (WTI)": {
-      "price": 78.3,
-      "change_pct": 2.3
+      "price": 78.72,
+      "change_pct": 2.85
     },
     "Silver": {
-      "price": 41.79,
-      "change_pct": -2.5
+      "price": 42.71,
+      "change_pct": -0.36
     }
   },
   "crypto": {
     "BTC": {
-      "price": 42763,
-      "change_pct": -5.69
+      "price": 44418,
+      "change_pct": -0.39
     },
     "ETH": {
-      "price": 1323.59,
-      "change_pct": -5.66
+      "price": 1370.06,
+      "change_pct": -1.58
     },
     "SOL": {
-      "price": 53.27,
-      "change_pct": -4.65
+      "price": 54.43,
+      "change_pct": -1.49
     },
     "BNB": {
-      "price": 418.55,
-      "change_pct": -3.93
+      "price": 431.34,
+      "change_pct": -0.09
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low"
-    },
-    {
-      "source": "CNBC",
       "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry"
     },
     {
-      "source": "MarketWatch",
-      "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity."
+      "source": "CNBC",
+      "title": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan"
     },
     {
       "source": "MarketWatch",
-      "title": "Don\u2019t blame your doctor for being burned out and distracted. Take these steps instead to make sure you\u2019re heard."
+      "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns"
     }
   ]
 }
