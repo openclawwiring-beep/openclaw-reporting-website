@@ -1,5 +1,5 @@
 {
-  "generated_at": "Wednesday, December 16 2026  22:52 PT",
+  "generated_at": "Thursday, December 17 2026  05:58 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3700.3,
-      "change_pct": 0.15
+      "price": 3696.6,
+      "change_pct": 0.04
     },
     "Oil (WTI)": {
-      "price": 79.6,
-      "change_pct": -0.09
+      "price": 80.48,
+      "change_pct": 0.7
     },
     "Silver": {
-      "price": 43.35,
-      "change_pct": 0.98
+      "price": 43.63,
+      "change_pct": 1.36
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45181,
-      "change_pct": 1.92
+      "price": 45516,
+      "change_pct": 4.02
     },
     "ETH": {
-      "price": 1406.56,
-      "change_pct": 1.18
+      "price": 1442.74,
+      "change_pct": 5.44
     },
     "SOL": {
-      "price": 55.87,
-      "change_pct": 1.04
+      "price": 56.95,
+      "change_pct": 3.56
     },
     "BNB": {
-      "price": 434.6,
-      "change_pct": 0.85
+      "price": 436.65,
+      "change_pct": 2.44
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates"
+      "title": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed"
     },
     {
       "source": "CNBC",
-      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung"
+      "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote"
     },
     {
       "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+      "title": "The soup aisle is getting a makeover thanks to America\u2019s unyielding quest for protein"
     },
     {
       "source": "MarketWatch",
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it."
+      "title": "Why the E.U. just fined TikTok $2 billion for acting like a \u2018slot machine\u2019 \u2014 and ordered it to kill infinite scroll"
     }
   ]
 }
