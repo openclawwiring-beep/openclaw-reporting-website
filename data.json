@@ -1,72 +1,72 @@
 {
-  "generated_at": "Thursday, December 17 2026  10:54 PT",
-  "market_status": "Live \u2014 as of 13:54 ET",
+  "generated_at": "Thursday, December 17 2026  14:39 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7179.16,
-      "change_pct": 3.0
+      "price": 7196.6,
+      "change_pct": 3.25
     },
     "Nasdaq": {
-      "price": 24374.38,
-      "change_pct": 4.03
+      "price": 24420.18,
+      "change_pct": 4.23
     },
     "Dow Jones": {
-      "price": 48861.15,
-      "change_pct": 2.01
+      "price": 48973.79,
+      "change_pct": 2.24
     },
     "Russell 2000": {
-      "price": 2665.74,
-      "change_pct": 2.26
+      "price": 2667.86,
+      "change_pct": 2.34
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3722.6,
-      "change_pct": 0.74
+      "price": 3714.2,
+      "change_pct": 0.51
     },
     "Oil (WTI)": {
-      "price": 80.53,
-      "change_pct": 0.76
+      "price": 80.64,
+      "change_pct": 0.9
     },
     "Silver": {
-      "price": 43.58,
-      "change_pct": 1.24
+      "price": 43.61,
+      "change_pct": 1.31
     }
   },
   "crypto": {
     "BTC": {
-      "price": 46149,
-      "change_pct": 6.46
+      "price": 45696,
+      "change_pct": 3.54
     },
     "ETH": {
-      "price": 1488.9,
-      "change_pct": 10.88
+      "price": 1475.15,
+      "change_pct": 8.68
     },
     "SOL": {
-      "price": 57.95,
-      "change_pct": 7.49
+      "price": 57.29,
+      "change_pct": 5.21
     },
     "BNB": {
-      "price": 444.52,
-      "change_pct": 4.91
+      "price": 443.08,
+      "change_pct": 3.08
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates"
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops"
     },
     {
       "source": "CNBC",
-      "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law"
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel"
     },
     {
       "source": "MarketWatch",
-      "title": "We used AI to plan a trip to Italy on our Social Security budget \u2014 and saved hundreds of dollars"
+      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here\u2019s what it means for Social Security."
     },
     {
       "source": "MarketWatch",
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
+      "title": "Nike\u2019s earnings test Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest"
     }
   ]
 }
