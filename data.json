@@ -1,72 +1,72 @@
 {
-  "generated_at": "Thursday, December 17 2026  05:58 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Thursday, December 17 2026  10:54 PT",
+  "market_status": "Live \u2014 as of 13:54 ET",
   "stocks": {
     "S&P 500": {
-      "price": 6974.08,
-      "change_pct": 1.17
+      "price": 7179.16,
+      "change_pct": 3.0
     },
     "Nasdaq": {
-      "price": 23448.5,
-      "change_pct": 1.47
+      "price": 24374.38,
+      "change_pct": 4.03
     },
     "Dow Jones": {
-      "price": 47916.42,
-      "change_pct": 0.41
+      "price": 48861.15,
+      "change_pct": 2.01
     },
     "Russell 2000": {
-      "price": 2606.77,
-      "change_pct": 0.84
+      "price": 2665.74,
+      "change_pct": 2.26
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3696.6,
-      "change_pct": 0.04
+      "price": 3722.6,
+      "change_pct": 0.74
     },
     "Oil (WTI)": {
-      "price": 80.48,
-      "change_pct": 0.7
+      "price": 80.53,
+      "change_pct": 0.76
     },
     "Silver": {
-      "price": 43.63,
-      "change_pct": 1.36
+      "price": 43.58,
+      "change_pct": 1.24
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45516,
-      "change_pct": 4.02
+      "price": 46149,
+      "change_pct": 6.46
     },
     "ETH": {
-      "price": 1442.74,
-      "change_pct": 5.44
+      "price": 1488.9,
+      "change_pct": 10.88
     },
     "SOL": {
-      "price": 56.95,
-      "change_pct": 3.56
+      "price": 57.95,
+      "change_pct": 7.49
     },
     "BNB": {
-      "price": 436.65,
-      "change_pct": 2.44
+      "price": 444.52,
+      "change_pct": 4.91
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed"
+      "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates"
     },
     {
       "source": "CNBC",
-      "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote"
+      "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law"
     },
     {
       "source": "MarketWatch",
-      "title": "The soup aisle is getting a makeover thanks to America\u2019s unyielding quest for protein"
+      "title": "We used AI to plan a trip to Italy on our Social Security budget \u2014 and saved hundreds of dollars"
     },
     {
       "source": "MarketWatch",
-      "title": "Why the E.U. just fined TikTok $2 billion for acting like a \u2018slot machine\u2019 \u2014 and ordered it to kill infinite scroll"
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
     }
   ]
 }
