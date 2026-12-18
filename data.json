@@ -1,18 +1,18 @@
 {
-  "generated_at": "Thursday, December 17 2026  23:51 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Friday, December 18 2026  06:41 PT",
+  "market_status": "Live \u2014 as of 09:41 ET",
   "stocks": {
     "S&P 500": {
-      "price": 7196.6,
-      "change_pct": 3.25
+      "price": 7200.69,
+      "change_pct": 0.04
     },
     "Nasdaq": {
-      "price": 24420.18,
-      "change_pct": 4.23
+      "price": 24417.84,
+      "change_pct": -0.02
     },
     "Dow Jones": {
-      "price": 48973.79,
-      "change_pct": 2.24
+      "price": 49077.98,
+      "change_pct": 0.2
     },
     "Russell 2000": {
       "price": 2667.86,
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3685.9,
-      "change_pct": -0.3
+      "price": 3659.4,
+      "change_pct": -0.85
     },
     "Oil (WTI)": {
-      "price": 80.67,
-      "change_pct": 0.0
+      "price": 80.71,
+      "change_pct": 0.17
     },
     "Silver": {
-      "price": 42.82,
-      "change_pct": -0.43
+      "price": 42.52,
+      "change_pct": -0.85
     }
   },
   "crypto": {
     "BTC": {
-      "price": 44837,
-      "change_pct": -0.83
+      "price": 44339,
+      "change_pct": -2.01
     },
     "ETH": {
-      "price": 1430.67,
-      "change_pct": 1.68
+      "price": 1438.43,
+      "change_pct": -0.21
     },
     "SOL": {
-      "price": 55.68,
-      "change_pct": -0.85
+      "price": 55.12,
+      "change_pct": -2.86
     },
     "BNB": {
-      "price": 432.34,
-      "change_pct": -0.53
+      "price": 432.23,
+      "change_pct": -0.71
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel"
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains"
     },
     {
       "source": "CNBC",
-      "title": "Nasdaq-100 futures slide, dragged lower by Micron\u2019s post-earnings slump: Live updates"
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel"
     },
     {
       "source": "MarketWatch",
-      "title": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest"
+      "title": "Micron\u2019s days of blowout earnings forecasts may be in the past"
     },
     {
       "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
     }
   ]
 }
