@@ -1,72 +1,72 @@
 {
-  "generated_at": "Friday, December 18 2026  06:41 PT",
-  "market_status": "Live \u2014 as of 09:41 ET",
+  "generated_at": "Friday, December 18 2026  11:29 PT",
+  "market_status": "Live \u2014 as of 14:29 ET",
   "stocks": {
     "S&P 500": {
-      "price": 7200.69,
-      "change_pct": 0.04
+      "price": 7293.72,
+      "change_pct": 1.33
     },
     "Nasdaq": {
-      "price": 24417.84,
-      "change_pct": -0.02
+      "price": 24797.02,
+      "change_pct": 1.53
     },
     "Dow Jones": {
-      "price": 49077.98,
-      "change_pct": 0.2
+      "price": 49610.6,
+      "change_pct": 1.28
     },
     "Russell 2000": {
-      "price": 2667.86,
-      "change_pct": 2.34
+      "price": 2688.06,
+      "change_pct": 0.74
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3659.4,
-      "change_pct": -0.85
+      "price": 3670.9,
+      "change_pct": -0.54
     },
     "Oil (WTI)": {
-      "price": 80.71,
-      "change_pct": 0.17
+      "price": 80.83,
+      "change_pct": 0.32
     },
     "Silver": {
-      "price": 42.52,
-      "change_pct": -0.85
+      "price": 43.03,
+      "change_pct": 0.34
     }
   },
   "crypto": {
     "BTC": {
-      "price": 44339,
-      "change_pct": -2.01
+      "price": 45698,
+      "change_pct": -0.52
     },
     "ETH": {
-      "price": 1438.43,
-      "change_pct": -0.21
+      "price": 1497.04,
+      "change_pct": 0.74
     },
     "SOL": {
-      "price": 55.12,
-      "change_pct": -2.86
+      "price": 57.7,
+      "change_pct": -0.31
     },
     "BNB": {
-      "price": 432.23,
-      "change_pct": -0.71
+      "price": 443.42,
+      "change_pct": -0.0
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains"
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing"
     },
     {
       "source": "CNBC",
-      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel"
+      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry"
     },
     {
       "source": "MarketWatch",
-      "title": "Micron\u2019s days of blowout earnings forecasts may be in the past"
+      "title": "Warren Buffett\u2019s will is full of information \u2014 but is it too much information?"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up."
     }
   ]
 }
