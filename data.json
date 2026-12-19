@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, December 19 2026  10:06 PT",
+  "generated_at": "Saturday, December 19 2026  13:34 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,20 +35,20 @@
   },
   "crypto": {
     "BTC": {
-      "price": 46761,
-      "change_pct": 2.22
+      "price": 47188,
+      "change_pct": 3.47
     },
     "ETH": {
-      "price": 1540.64,
-      "change_pct": 2.77
+      "price": 1556.77,
+      "change_pct": 3.86
     },
     "SOL": {
-      "price": 59.53,
-      "change_pct": 3.67
+      "price": 60.19,
+      "change_pct": 5.0
     },
     "BNB": {
-      "price": 450.38,
-      "change_pct": 1.62
+      "price": 454.09,
+      "change_pct": 2.71
     }
   },
   "headlines": [
@@ -62,11 +62,11 @@
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
     },
     {
       "source": "MarketWatch",
-      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning."
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
     }
   ]
 }
