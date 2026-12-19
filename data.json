@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, December 19 2026  05:51 PT",
+  "generated_at": "Saturday, December 19 2026  10:06 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,38 +35,38 @@
   },
   "crypto": {
     "BTC": {
-      "price": 47239,
-      "change_pct": 7.68
+      "price": 46761,
+      "change_pct": 2.22
     },
     "ETH": {
-      "price": 1559.65,
-      "change_pct": 9.8
+      "price": 1540.64,
+      "change_pct": 2.77
     },
     "SOL": {
-      "price": 60.18,
-      "change_pct": 10.05
+      "price": 59.53,
+      "change_pct": 3.67
     },
     "BNB": {
-      "price": 454.58,
-      "change_pct": 6.16
+      "price": 450.38,
+      "change_pct": 1.62
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time"
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet"
     },
     {
       "source": "CNBC",
-      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds"
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
     },
     {
       "source": "MarketWatch",
-      "title": "Why this bond-market indicator suggests the stock market\u2019s selloff has further to go"
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning."
     }
   ]
 }
