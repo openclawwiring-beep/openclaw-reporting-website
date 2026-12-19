@@ -1,60 +1,60 @@
 {
-  "generated_at": "Friday, December 18 2026  11:29 PT",
-  "market_status": "Live \u2014 as of 14:29 ET",
+  "generated_at": "Friday, December 18 2026  17:58 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7293.72,
-      "change_pct": 1.33
+      "price": 7301.33,
+      "change_pct": 1.43
     },
     "Nasdaq": {
-      "price": 24797.02,
-      "change_pct": 1.53
+      "price": 24888.18,
+      "change_pct": 1.9
     },
     "Dow Jones": {
-      "price": 49610.6,
-      "change_pct": 1.28
+      "price": 49574.63,
+      "change_pct": 1.21
     },
     "Russell 2000": {
-      "price": 2688.06,
-      "change_pct": 0.74
+      "price": 2687.17,
+      "change_pct": 0.71
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3670.9,
-      "change_pct": -0.54
+      "price": 3675.1,
+      "change_pct": -0.43
     },
     "Oil (WTI)": {
-      "price": 80.83,
-      "change_pct": 0.32
+      "price": 81.05,
+      "change_pct": 0.6
     },
     "Silver": {
-      "price": 43.03,
-      "change_pct": 0.34
+      "price": 43.1,
+      "change_pct": 0.51
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45698,
-      "change_pct": -0.52
+      "price": 47010,
+      "change_pct": 4.0
     },
     "ETH": {
-      "price": 1497.04,
-      "change_pct": 0.74
+      "price": 1563.57,
+      "change_pct": 7.94
     },
     "SOL": {
-      "price": 57.7,
-      "change_pct": -0.31
+      "price": 59.56,
+      "change_pct": 6.07
     },
     "BNB": {
-      "price": 443.42,
-      "change_pct": -0.0
+      "price": 452.53,
+      "change_pct": 3.23
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing"
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time"
     },
     {
       "source": "CNBC",
@@ -62,11 +62,11 @@
     },
     {
       "source": "MarketWatch",
-      "title": "Warren Buffett\u2019s will is full of information \u2014 but is it too much information?"
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
     },
     {
       "source": "MarketWatch",
-      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up."
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
     }
   ]
 }
