@@ -1,5 +1,5 @@
 {
-  "generated_at": "Friday, December 18 2026  23:42 PT",
+  "generated_at": "Saturday, December 19 2026  05:51 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,20 +35,20 @@
   },
   "crypto": {
     "BTC": {
-      "price": 47170,
-      "change_pct": 5.23
+      "price": 47239,
+      "change_pct": 7.68
     },
     "ETH": {
-      "price": 1570.27,
-      "change_pct": 9.86
+      "price": 1559.65,
+      "change_pct": 9.8
     },
     "SOL": {
-      "price": 60.16,
-      "change_pct": 8.16
+      "price": 60.18,
+      "change_pct": 10.05
     },
     "BNB": {
-      "price": 455.38,
-      "change_pct": 5.32
+      "price": 454.58,
+      "change_pct": 6.16
     }
   },
   "headlines": [
@@ -58,15 +58,15 @@
     },
     {
       "source": "CNBC",
-      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay"
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds"
     },
     {
       "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+      "title": "Why this bond-market indicator suggests the stock market\u2019s selloff has further to go"
     }
   ]
 }
