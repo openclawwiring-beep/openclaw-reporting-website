@@ -1,5 +1,5 @@
 {
-  "generated_at": "Sunday, December 20 2026  08:51 PT",
+  "generated_at": "Sunday, December 20 2026  12:28 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,38 +35,38 @@
   },
   "crypto": {
     "BTC": {
-      "price": 46537,
-      "change_pct": -1.32
+      "price": 46850,
+      "change_pct": -0.25
     },
     "ETH": {
-      "price": 1539.17,
-      "change_pct": -1.42
+      "price": 1554.83,
+      "change_pct": 0.55
     },
     "SOL": {
-      "price": 59.83,
-      "change_pct": -0.5
+      "price": 60.44,
+      "change_pct": 1.07
     },
     "BNB": {
-      "price": 449.71,
-      "change_pct": -1.11
+      "price": 453.76,
+      "change_pct": 0.36
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet"
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
     },
     {
       "source": "CNBC",
-      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says"
+      "title": "Anthropic to block Claude from being used to pretrain new AI models"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
     },
     {
       "source": "MarketWatch",
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "How Micron morphed into one of America\u2019s biggest moneymakers \u2014 in three charts"
     }
   ]
 }
