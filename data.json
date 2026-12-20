@@ -1,5 +1,5 @@
 {
-  "generated_at": "Sunday, December 20 2026  03:40 PT",
+  "generated_at": "Sunday, December 20 2026  08:51 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,20 +35,20 @@
   },
   "crypto": {
     "BTC": {
-      "price": 46500,
-      "change_pct": -1.53
+      "price": 46537,
+      "change_pct": -1.32
     },
     "ETH": {
-      "price": 1551.18,
-      "change_pct": -1.04
+      "price": 1539.17,
+      "change_pct": -1.42
     },
     "SOL": {
       "price": 59.83,
-      "change_pct": -0.42
+      "change_pct": -0.5
     },
     "BNB": {
-      "price": 451.35,
-      "change_pct": -0.94
+      "price": 449.71,
+      "change_pct": -1.11
     }
   },
   "headlines": [
@@ -58,15 +58,15 @@
     },
     {
       "source": "CNBC",
-      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table"
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says"
     },
     {
       "source": "MarketWatch",
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?"
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+      "title": "How Micron morphed into one of America\u2019s biggest moneymakers \u2014 in three charts"
     }
   ]
 }
