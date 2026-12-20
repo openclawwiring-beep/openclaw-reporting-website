@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, December 19 2026  21:32 PT",
+  "generated_at": "Sunday, December 20 2026  03:40 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,20 +35,20 @@
   },
   "crypto": {
     "BTC": {
-      "price": 46285,
-      "change_pct": -1.43
+      "price": 46500,
+      "change_pct": -1.53
     },
     "ETH": {
-      "price": 1539.02,
-      "change_pct": -1.09
+      "price": 1551.18,
+      "change_pct": -1.04
     },
     "SOL": {
-      "price": 59.11,
-      "change_pct": -1.48
+      "price": 59.83,
+      "change_pct": -0.42
     },
     "BNB": {
-      "price": 448.27,
-      "change_pct": -1.01
+      "price": 451.35,
+      "change_pct": -0.94
     }
   },
   "headlines": [
