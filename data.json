@@ -1,6 +1,6 @@
 {
-  "generated_at": "Sunday, December 20 2026  20:03 PT",
-  "market_status": "Friday close \u2014 market closed",
+  "generated_at": "Monday, December 21 2026  04:10 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
       "price": 7301.33,
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3672.2,
-      "change_pct": -0.15
+      "price": 3659.3,
+      "change_pct": -0.7
     },
     "Oil (WTI)": {
-      "price": 81.1,
-      "change_pct": 0.51
+      "price": 80.89,
+      "change_pct": -0.59
     },
     "Silver": {
-      "price": 43.24,
-      "change_pct": 0.22
+      "price": 42.85,
+      "change_pct": -1.66
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45599,
-      "change_pct": -1.8
+      "price": 45087,
+      "change_pct": -3.01
     },
     "ETH": {
-      "price": 1504.93,
-      "change_pct": -2.66
+      "price": 1494.6,
+      "change_pct": -3.73
     },
     "SOL": {
-      "price": 59.02,
-      "change_pct": -0.62
+      "price": 57.86,
+      "change_pct": -3.57
     },
     "BNB": {
-      "price": 445.12,
-      "change_pct": -1.03
+      "price": 440.63,
+      "change_pct": -2.36
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
+      "title": "Higher yields are only half the story. Why bond pros see more upside in 2027"
     },
     {
       "source": "CNBC",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
+      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
+      "title": "How to take Warren Buffett\u2019s advice \u2014 and provide a child with a gift to lower their financial stress, possibly for a lifetime"
     },
     {
       "source": "MarketWatch",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+      "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns"
     }
   ]
 }
