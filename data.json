@@ -1,72 +1,72 @@
 {
-  "generated_at": "Monday, December 21 2026  04:10 PT",
+  "generated_at": "Monday, December 21 2026  13:13 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7301.33,
-      "change_pct": 1.43
+      "price": 7349.16,
+      "change_pct": 0.63
     },
     "Nasdaq": {
-      "price": 24888.18,
-      "change_pct": 1.9
+      "price": 25017.28,
+      "change_pct": 0.53
     },
     "Dow Jones": {
-      "price": 49574.63,
-      "change_pct": 1.21
+      "price": 49799.83,
+      "change_pct": 0.41
     },
     "Russell 2000": {
-      "price": 2687.17,
-      "change_pct": 0.71
+      "price": 2695.93,
+      "change_pct": 0.32
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3659.3,
-      "change_pct": -0.7
+      "price": 3635.7,
+      "change_pct": -1.34
     },
     "Oil (WTI)": {
-      "price": 80.89,
-      "change_pct": -0.59
+      "price": 81.74,
+      "change_pct": 0.45
     },
     "Silver": {
-      "price": 42.85,
-      "change_pct": -1.66
+      "price": 42.24,
+      "change_pct": -3.07
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45087,
-      "change_pct": -3.01
+      "price": 44882,
+      "change_pct": -3.76
     },
     "ETH": {
-      "price": 1494.6,
-      "change_pct": -3.73
+      "price": 1475.34,
+      "change_pct": -4.65
     },
     "SOL": {
-      "price": 57.86,
-      "change_pct": -3.57
+      "price": 57.28,
+      "change_pct": -4.71
     },
     "BNB": {
-      "price": 440.63,
-      "change_pct": -2.36
+      "price": 438.55,
+      "change_pct": -2.77
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Higher yields are only half the story. Why bond pros see more upside in 2027"
+      "title": "Anthropic and OpenAI announce new models as safety debate intensifies"
     },
     {
       "source": "CNBC",
-      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks"
+      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake"
     },
     {
       "source": "MarketWatch",
-      "title": "How to take Warren Buffett\u2019s advice \u2014 and provide a child with a gift to lower their financial stress, possibly for a lifetime"
+      "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?"
     },
     {
       "source": "MarketWatch",
-      "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns"
+      "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?"
     }
   ]
 }
