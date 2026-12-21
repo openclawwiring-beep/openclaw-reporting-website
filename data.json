@@ -1,5 +1,5 @@
 {
-  "generated_at": "Sunday, December 20 2026  15:46 PT",
+  "generated_at": "Sunday, December 20 2026  20:03 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,34 +21,34 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3684.7,
-      "change_pct": 0.18
+      "price": 3672.2,
+      "change_pct": -0.15
     },
     "Oil (WTI)": {
-      "price": 81.09,
-      "change_pct": 0.5
+      "price": 81.1,
+      "change_pct": 0.51
     },
     "Silver": {
-      "price": 43.47,
-      "change_pct": 0.77
+      "price": 43.24,
+      "change_pct": 0.22
     }
   },
   "crypto": {
     "BTC": {
-      "price": 46332,
-      "change_pct": -1.54
+      "price": 45599,
+      "change_pct": -1.8
     },
     "ETH": {
-      "price": 1538.59,
-      "change_pct": -1.61
+      "price": 1504.93,
+      "change_pct": -2.66
     },
     "SOL": {
-      "price": 59.32,
-      "change_pct": -1.71
+      "price": 59.02,
+      "change_pct": -0.62
     },
     "BNB": {
-      "price": 450.37,
-      "change_pct": -0.71
+      "price": 445.12,
+      "change_pct": -1.03
     }
   },
   "headlines": [
@@ -58,7 +58,7 @@
     },
     {
       "source": "CNBC",
-      "title": "Stock futures tick higher after Wall Street posts winning week: Live updates"
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
     },
     {
       "source": "MarketWatch",
