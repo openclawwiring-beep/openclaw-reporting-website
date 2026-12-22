@@ -1,5 +1,5 @@
 {
-  "generated_at": "Monday, December 21 2026  18:48 PT",
+  "generated_at": "Tuesday, December 22 2026  01:51 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3633.1,
-      "change_pct": -1.41
+      "price": 3605.8,
+      "change_pct": -0.2
     },
     "Oil (WTI)": {
-      "price": 81.52,
-      "change_pct": 0.18
+      "price": 82.42,
+      "change_pct": 1.14
     },
     "Silver": {
-      "price": 42.31,
-      "change_pct": -2.91
+      "price": 41.47,
+      "change_pct": -0.65
     }
   },
   "crypto": {
     "BTC": {
-      "price": 45511,
-      "change_pct": -0.63
+      "price": 45339,
+      "change_pct": -0.0
     },
     "ETH": {
-      "price": 1504.5,
-      "change_pct": -0.03
+      "price": 1463.58,
+      "change_pct": -2.21
     },
     "SOL": {
-      "price": 58.1,
-      "change_pct": -1.28
+      "price": 57.35,
+      "change_pct": -1.19
     },
     "BNB": {
-      "price": 445.62,
-      "change_pct": 0.06
+      "price": 442.47,
+      "change_pct": -0.12
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout"
+      "title": "Chip stocks fall after House passes bill tightening AI export controls"
     },
     {
       "source": "CNBC",
-      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote"
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
     },
     {
       "source": "MarketWatch",
       "title": "Is it fair to ask a family member for a loan right before Christmas?"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?"
     }
   ]
 }
