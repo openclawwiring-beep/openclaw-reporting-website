@@ -1,5 +1,5 @@
 {
-  "generated_at": "Monday, December 21 2026  13:13 PT",
+  "generated_at": "Monday, December 21 2026  18:48 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -15,58 +15,58 @@
       "change_pct": 0.41
     },
     "Russell 2000": {
-      "price": 2695.93,
-      "change_pct": 0.32
+      "price": 2695.66,
+      "change_pct": 0.31
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3635.7,
-      "change_pct": -1.34
+      "price": 3633.1,
+      "change_pct": -1.41
     },
     "Oil (WTI)": {
-      "price": 81.74,
-      "change_pct": 0.45
+      "price": 81.52,
+      "change_pct": 0.18
     },
     "Silver": {
-      "price": 42.24,
-      "change_pct": -3.07
+      "price": 42.31,
+      "change_pct": -2.91
     }
   },
   "crypto": {
     "BTC": {
-      "price": 44882,
-      "change_pct": -3.76
+      "price": 45511,
+      "change_pct": -0.63
     },
     "ETH": {
-      "price": 1475.34,
-      "change_pct": -4.65
+      "price": 1504.5,
+      "change_pct": -0.03
     },
     "SOL": {
-      "price": 57.28,
-      "change_pct": -4.71
+      "price": 58.1,
+      "change_pct": -1.28
     },
     "BNB": {
-      "price": 438.55,
-      "change_pct": -2.77
+      "price": 445.62,
+      "change_pct": 0.06
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Anthropic and OpenAI announce new models as safety debate intensifies"
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout"
     },
     {
       "source": "CNBC",
-      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake"
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?"
     },
     {
       "source": "MarketWatch",
       "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?"
     }
   ]
 }
