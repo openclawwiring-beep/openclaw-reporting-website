@@ -1,72 +1,72 @@
 {
-  "generated_at": "Wednesday, December 23 2026  01:35 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Wednesday, December 23 2026  09:01 PT",
+  "market_status": "Live \u2014 as of 12:01 ET",
   "stocks": {
     "S&P 500": {
-      "price": 7318.07,
-      "change_pct": -0.41
+      "price": 7332.6,
+      "change_pct": 0.23
     },
     "Nasdaq": {
-      "price": 24745.98,
-      "change_pct": -1.08
+      "price": 24827.68,
+      "change_pct": 0.35
     },
     "Dow Jones": {
-      "price": 49781.23,
-      "change_pct": -0.04
+      "price": 49882.37,
+      "change_pct": 0.23
     },
     "Russell 2000": {
-      "price": 2676.87,
-      "change_pct": -0.72
+      "price": 2674.69,
+      "change_pct": -0.08
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3618.2,
-      "change_pct": 0.57
+      "price": 3601.3,
+      "change_pct": 0.1
     },
     "Oil (WTI)": {
-      "price": 82.16,
-      "change_pct": -1.97
+      "price": 81.45,
+      "change_pct": -2.82
     },
     "Silver": {
-      "price": 41.51,
-      "change_pct": 0.95
+      "price": 41.48,
+      "change_pct": 0.89
     }
   },
   "crypto": {
     "BTC": {
-      "price": 47124,
-      "change_pct": 3.85
+      "price": 46751,
+      "change_pct": 3.14
     },
     "ETH": {
-      "price": 1517.52,
-      "change_pct": 3.48
+      "price": 1502.39,
+      "change_pct": 2.31
     },
     "SOL": {
-      "price": 58.83,
-      "change_pct": 2.43
+      "price": 58.61,
+      "change_pct": 2.11
     },
     "BNB": {
-      "price": 450.64,
-      "change_pct": 1.8
+      "price": 448.54,
+      "change_pct": 1.61
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker"
+      "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows"
     },
     {
       "source": "CNBC",
-      "title": "Trump says 'no immediate plan' for new military action against Iran"
+      "title": "Republicans are losing faith in the economy under Trump, surveys show"
     },
     {
       "source": "MarketWatch",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?"
+      "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war"
     },
     {
       "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+      "title": "AI is hungry for energy and debt \u2014 and individual investors could help feed it in 2027"
     }
   ]
 }
