@@ -1,5 +1,5 @@
 {
-  "generated_at": "Tuesday, December 22 2026  14:17 PT",
+  "generated_at": "Tuesday, December 22 2026  18:43 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,40 +21,40 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3615.8,
-      "change_pct": 0.08
+      "price": 3623.7,
+      "change_pct": 0.3
     },
     "Oil (WTI)": {
-      "price": 84.52,
-      "change_pct": 3.72
+      "price": 83.97,
+      "change_pct": 3.04
     },
     "Silver": {
-      "price": 41.76,
-      "change_pct": 0.05
+      "price": 41.8,
+      "change_pct": 0.14
     }
   },
   "crypto": {
     "BTC": {
-      "price": 48578,
-      "change_pct": 8.03
+      "price": 46982,
+      "change_pct": 3.2
     },
     "ETH": {
-      "price": 1564.42,
-      "change_pct": 5.64
+      "price": 1512.24,
+      "change_pct": 0.61
     },
     "SOL": {
-      "price": 61.77,
-      "change_pct": 7.1
+      "price": 58.42,
+      "change_pct": 0.58
     },
     "BNB": {
-      "price": 465.76,
-      "change_pct": 5.8
+      "price": 449.76,
+      "change_pct": 0.99
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight"
+      "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill"
     },
     {
       "source": "CNBC",
@@ -62,11 +62,11 @@
     },
     {
       "source": "MarketWatch",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+      "title": "Is it fair to ask a family member for a loan right before Christmas?"
     },
     {
       "source": "MarketWatch",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?"
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
     }
   ]
 }
