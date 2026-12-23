@@ -1,72 +1,72 @@
 {
-  "generated_at": "Wednesday, December 23 2026  09:01 PT",
-  "market_status": "Live \u2014 as of 12:01 ET",
+  "generated_at": "Wednesday, December 23 2026  14:01 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7332.6,
-      "change_pct": 0.23
+      "price": 7378.44,
+      "change_pct": 0.86
     },
     "Nasdaq": {
-      "price": 24827.68,
-      "change_pct": 0.35
+      "price": 25028.96,
+      "change_pct": 1.16
     },
     "Dow Jones": {
-      "price": 49882.37,
-      "change_pct": 0.23
+      "price": 50106.46,
+      "change_pct": 0.68
     },
     "Russell 2000": {
-      "price": 2674.69,
-      "change_pct": -0.08
+      "price": 2688.78,
+      "change_pct": 0.45
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3601.3,
-      "change_pct": 0.1
+      "price": 3640.2,
+      "change_pct": 1.18
     },
     "Oil (WTI)": {
-      "price": 81.45,
-      "change_pct": -2.82
+      "price": 81.23,
+      "change_pct": -3.08
     },
     "Silver": {
-      "price": 41.48,
-      "change_pct": 0.89
+      "price": 42.26,
+      "change_pct": 2.77
     }
   },
   "crypto": {
     "BTC": {
-      "price": 46751,
-      "change_pct": 3.14
+      "price": 46906,
+      "change_pct": -2.23
     },
     "ETH": {
-      "price": 1502.39,
-      "change_pct": 2.31
+      "price": 1516.82,
+      "change_pct": -2.04
     },
     "SOL": {
-      "price": 58.61,
-      "change_pct": 2.11
+      "price": 58.8,
+      "change_pct": -3.83
     },
     "BNB": {
-      "price": 448.54,
-      "change_pct": 1.61
+      "price": 453.03,
+      "change_pct": -1.91
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows"
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
     },
     {
       "source": "CNBC",
-      "title": "Republicans are losing faith in the economy under Trump, surveys show"
+      "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019"
     },
     {
       "source": "MarketWatch",
-      "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war"
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
     },
     {
       "source": "MarketWatch",
-      "title": "AI is hungry for energy and debt \u2014 and individual investors could help feed it in 2027"
+      "title": "Anthropic\u2019s stock jumps 10% as analysts chart a path to more gains in 2027"
     }
   ]
 }
