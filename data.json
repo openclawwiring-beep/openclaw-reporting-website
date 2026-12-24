@@ -1,5 +1,5 @@
 {
-  "generated_at": "Wednesday, December 23 2026  18:51 PT",
+  "generated_at": "Thursday, December 24 2026  01:52 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3639.2,
-      "change_pct": 1.15
+      "price": 3667.0,
+      "change_pct": 1.92
     },
     "Oil (WTI)": {
-      "price": 81.2,
-      "change_pct": -3.11
+      "price": 80.81,
+      "change_pct": -3.58
     },
     "Silver": {
-      "price": 42.27,
-      "change_pct": 2.81
+      "price": 42.72,
+      "change_pct": 3.9
     }
   },
   "crypto": {
     "BTC": {
-      "price": 47202,
-      "change_pct": 0.16
+      "price": 48189,
+      "change_pct": 2.22
     },
     "ETH": {
-      "price": 1533.53,
-      "change_pct": 0.9
+      "price": 1568.72,
+      "change_pct": 3.28
     },
     "SOL": {
-      "price": 59.17,
-      "change_pct": 0.96
+      "price": 60.32,
+      "change_pct": 2.28
     },
     "BNB": {
-      "price": 454.03,
-      "change_pct": 0.75
+      "price": 463.07,
+      "change_pct": 2.83
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts"
+      "title": "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027"
     },
     {
       "source": "CNBC",
-      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users"
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
     },
     {
       "source": "MarketWatch",
-      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?"
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+      "title": "AI is getting smarter than people, Sam Altman warns \u2014\u00a0as he pitches new federal guardrails"
     }
   ]
 }
