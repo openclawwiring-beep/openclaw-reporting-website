@@ -1,5 +1,5 @@
 {
-  "generated_at": "Wednesday, December 23 2026  14:01 PT",
+  "generated_at": "Wednesday, December 23 2026  18:51 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3640.2,
-      "change_pct": 1.18
+      "price": 3639.2,
+      "change_pct": 1.15
     },
     "Oil (WTI)": {
-      "price": 81.23,
-      "change_pct": -3.08
+      "price": 81.2,
+      "change_pct": -3.11
     },
     "Silver": {
-      "price": 42.26,
-      "change_pct": 2.77
+      "price": 42.27,
+      "change_pct": 2.81
     }
   },
   "crypto": {
     "BTC": {
-      "price": 46906,
-      "change_pct": -2.23
+      "price": 47202,
+      "change_pct": 0.16
     },
     "ETH": {
-      "price": 1516.82,
-      "change_pct": -2.04
+      "price": 1533.53,
+      "change_pct": 0.9
     },
     "SOL": {
-      "price": 58.8,
-      "change_pct": -3.83
+      "price": 59.17,
+      "change_pct": 0.96
     },
     "BNB": {
-      "price": 453.03,
-      "change_pct": -1.91
+      "price": 454.03,
+      "change_pct": 0.75
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts"
     },
     {
       "source": "CNBC",
-      "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019"
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
+      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?"
     },
     {
       "source": "MarketWatch",
-      "title": "Anthropic\u2019s stock jumps 10% as analysts chart a path to more gains in 2027"
+      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
     }
   ]
 }
