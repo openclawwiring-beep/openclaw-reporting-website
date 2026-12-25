@@ -1,6 +1,6 @@
 {
-  "generated_at": "Friday, December 25 2026  01:54 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Friday, December 25 2026  09:04 PT",
+  "market_status": "Live \u2014 as of 12:04 ET",
   "stocks": {
     "S&P 500": {
       "price": 7430.93,
@@ -35,34 +35,34 @@
   },
   "crypto": {
     "BTC": {
-      "price": 50298,
-      "change_pct": 4.24
+      "price": 49505,
+      "change_pct": -0.21
     },
     "ETH": {
-      "price": 1596.24,
-      "change_pct": 1.49
+      "price": 1576.67,
+      "change_pct": -0.07
     },
     "SOL": {
-      "price": 62.05,
-      "change_pct": 2.67
+      "price": 61.01,
+      "change_pct": -0.61
     },
     "BNB": {
-      "price": 470.67,
-      "change_pct": 1.62
+      "price": 466.34,
+      "change_pct": -0.34
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar"
     },
     {
       "source": "CNBC",
-      "title": "Business is booming in the year-round Christmas town"
+      "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile"
     },
     {
       "source": "MarketWatch",
-      "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?"
+      "title": "Is it fair to ask a family member for a loan right before Christmas?"
     },
     {
       "source": "MarketWatch",
