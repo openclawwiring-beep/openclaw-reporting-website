@@ -1,6 +1,6 @@
 {
-  "generated_at": "Friday, December 25 2026  09:04 PT",
-  "market_status": "Live \u2014 as of 12:04 ET",
+  "generated_at": "Friday, December 25 2026  14:02 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
       "price": 7430.93,
@@ -35,20 +35,20 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49505,
-      "change_pct": -0.21
+      "price": 49778,
+      "change_pct": 2.49
     },
     "ETH": {
-      "price": 1576.67,
-      "change_pct": -0.07
+      "price": 1585.79,
+      "change_pct": 2.48
     },
     "SOL": {
-      "price": 61.01,
-      "change_pct": -0.61
+      "price": 61.22,
+      "change_pct": 1.4
     },
     "BNB": {
-      "price": 466.34,
-      "change_pct": -0.34
+      "price": 466.87,
+      "change_pct": 1.61
     }
   },
   "headlines": [
@@ -62,11 +62,11 @@
     },
     {
       "source": "MarketWatch",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?"
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?"
     }
   ]
 }
