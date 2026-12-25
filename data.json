@@ -1,5 +1,5 @@
 {
-  "generated_at": "Thursday, December 24 2026  14:06 PT",
+  "generated_at": "Thursday, December 24 2026  18:42 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,20 +35,20 @@
   },
   "crypto": {
     "BTC": {
-      "price": 48558,
-      "change_pct": 2.99
+      "price": 49523,
+      "change_pct": 5.12
     },
     "ETH": {
-      "price": 1546.17,
-      "change_pct": 1.0
+      "price": 1567.72,
+      "change_pct": 2.5
     },
     "SOL": {
-      "price": 60.28,
-      "change_pct": 2.0
+      "price": 61.54,
+      "change_pct": 4.18
     },
     "BNB": {
-      "price": 459.29,
-      "change_pct": 1.04
+      "price": 464.96,
+      "change_pct": 2.62
     }
   },
   "headlines": [
@@ -62,11 +62,11 @@
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+      "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?"
     },
     {
       "source": "MarketWatch",
-      "title": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019"
+      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
     }
   ]
 }
