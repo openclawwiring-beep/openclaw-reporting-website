@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, December 26 2026  07:36 PT",
+  "generated_at": "Saturday, December 26 2026  11:55 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,20 +35,20 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49391,
-      "change_pct": 0.21
+      "price": 49460,
+      "change_pct": 0.05
     },
     "ETH": {
-      "price": 1576.9,
-      "change_pct": 0.48
+      "price": 1580.09,
+      "change_pct": 0.31
     },
     "SOL": {
-      "price": 60.1,
-      "change_pct": -1.41
+      "price": 60.28,
+      "change_pct": -1.11
     },
     "BNB": {
-      "price": 466.42,
-      "change_pct": 0.34
+      "price": 466.87,
+      "change_pct": 0.45
     }
   },
   "headlines": [
@@ -58,15 +58,15 @@
     },
     {
       "source": "CNBC",
-      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year"
+      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?"
     },
     {
       "source": "MarketWatch",
-      "title": "I don\u2019t want to exchange holiday gifts with my friends anymore. How can I get out of it?"
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
     }
   ]
 }
