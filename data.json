@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, December 26 2026  11:55 PT",
+  "generated_at": "Saturday, December 26 2026  15:24 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,20 +35,20 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49460,
-      "change_pct": 0.05
+      "price": 49251,
+      "change_pct": -1.23
     },
     "ETH": {
-      "price": 1580.09,
-      "change_pct": 0.31
+      "price": 1575.06,
+      "change_pct": -0.86
     },
     "SOL": {
-      "price": 60.28,
-      "change_pct": -1.11
+      "price": 59.91,
+      "change_pct": -2.4
     },
     "BNB": {
-      "price": 466.87,
-      "change_pct": 0.45
+      "price": 466.1,
+      "change_pct": -0.34
     }
   },
   "headlines": [
@@ -62,11 +62,11 @@
     },
     {
       "source": "MarketWatch",
-      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?"
+      "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement"
     },
     {
       "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?"
     }
   ]
 }
