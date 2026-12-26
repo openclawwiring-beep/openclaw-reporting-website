@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, December 26 2026  00:58 PT",
+  "generated_at": "Saturday, December 26 2026  07:36 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,26 +35,26 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49141,
-      "change_pct": -1.83
+      "price": 49391,
+      "change_pct": 0.21
     },
     "ETH": {
-      "price": 1568.26,
-      "change_pct": -1.59
+      "price": 1576.9,
+      "change_pct": 0.48
     },
     "SOL": {
-      "price": 60.05,
-      "change_pct": -3.17
+      "price": 60.1,
+      "change_pct": -1.41
     },
     "BNB": {
-      "price": 464.47,
-      "change_pct": -1.22
+      "price": 466.42,
+      "change_pct": 0.34
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar"
+      "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027"
     },
     {
       "source": "CNBC",
@@ -62,11 +62,11 @@
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
+      "title": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year"
     },
     {
       "source": "MarketWatch",
-      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?"
+      "title": "I don\u2019t want to exchange holiday gifts with my friends anymore. How can I get out of it?"
     }
   ]
 }
