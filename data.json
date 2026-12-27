@@ -1,5 +1,5 @@
 {
-  "generated_at": "Saturday, December 26 2026  18:43 PT",
+  "generated_at": "Sunday, December 27 2026  01:50 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3646.7,
-      "change_pct": -0.3
+      "price": 3651.5,
+      "change_pct": -0.16
     },
     "Oil (WTI)": {
-      "price": 80.93,
-      "change_pct": 0.11
+      "price": 80.63,
+      "change_pct": -0.26
     },
     "Silver": {
-      "price": 42.42,
-      "change_pct": -0.11
+      "price": 42.81,
+      "change_pct": 0.8
     }
   },
   "crypto": {
     "BTC": {
-      "price": 49142,
-      "change_pct": -1.59
+      "price": 49750,
+      "change_pct": 1.8
     },
     "ETH": {
-      "price": 1575.44,
-      "change_pct": -0.69
+      "price": 1595.59,
+      "change_pct": 2.16
     },
     "SOL": {
-      "price": 59.57,
-      "change_pct": -2.55
+      "price": 60.41,
+      "change_pct": 0.97
     },
     "BNB": {
-      "price": 465.13,
-      "change_pct": -0.17
+      "price": 469.58,
+      "change_pct": 1.44
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027"
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
     },
     {
       "source": "CNBC",
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
     },
     {
       "source": "MarketWatch",
       "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?"
     }
   ]
 }
