@@ -1,5 +1,5 @@
 {
-  "generated_at": "Sunday, December 27 2026  08:47 PT",
+  "generated_at": "Sunday, December 27 2026  13:15 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,20 +35,20 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49885,
-      "change_pct": 1.18
+      "price": 49777,
+      "change_pct": 0.83
     },
     "ETH": {
-      "price": 1594.95,
-      "change_pct": 1.26
-    },
-    "SOL": {
-      "price": 60.59,
+      "price": 1589.48,
       "change_pct": 0.86
     },
+    "SOL": {
+      "price": 60.47,
+      "change_pct": 0.51
+    },
     "BNB": {
-      "price": 469.67,
-      "change_pct": 0.88
+      "price": 468.11,
+      "change_pct": 0.37
     }
   },
   "headlines": [
@@ -62,11 +62,11 @@
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?"
+      "title": "The stock market hasn\u2019t bottomed yet. Here\u2019s why I\u2019m buying anyway."
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
     }
   ]
 }
