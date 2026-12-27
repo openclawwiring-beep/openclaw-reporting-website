@@ -1,5 +1,5 @@
 {
-  "generated_at": "Sunday, December 27 2026  01:50 PT",
+  "generated_at": "Sunday, December 27 2026  08:47 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -35,38 +35,38 @@
   },
   "crypto": {
     "BTC": {
-      "price": 49750,
-      "change_pct": 1.8
+      "price": 49885,
+      "change_pct": 1.18
     },
     "ETH": {
-      "price": 1595.59,
-      "change_pct": 2.16
+      "price": 1594.95,
+      "change_pct": 1.26
     },
     "SOL": {
-      "price": 60.41,
-      "change_pct": 0.97
+      "price": 60.59,
+      "change_pct": 0.86
     },
     "BNB": {
-      "price": 469.58,
-      "change_pct": 1.44
+      "price": 469.67,
+      "change_pct": 0.88
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
-    },
-    {
-      "source": "CNBC",
       "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts"
     },
     {
-      "source": "MarketWatch",
-      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+      "source": "CNBC",
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement"
+      "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
     }
   ]
 }
