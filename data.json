@@ -1,72 +1,72 @@
 {
-  "generated_at": "Monday, December 28 2026  00:44 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Monday, December 28 2026  11:45 PT",
+  "market_status": "Live \u2014 as of 14:45 ET",
   "stocks": {
     "S&P 500": {
-      "price": 7430.93,
-      "change_pct": 0.72
+      "price": 7418.67,
+      "change_pct": -0.16
     },
     "Nasdaq": {
-      "price": 25187.15,
-      "change_pct": 0.63
+      "price": 25073.06,
+      "change_pct": -0.45
     },
     "Dow Jones": {
-      "price": 50539.15,
-      "change_pct": 0.88
+      "price": 50520.72,
+      "change_pct": -0.04
     },
     "Russell 2000": {
-      "price": 2701.4,
-      "change_pct": 0.47
+      "price": 2692.77,
+      "change_pct": -0.32
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3611.2,
-      "change_pct": -0.31
+      "price": 3601.3,
+      "change_pct": -0.75
     },
     "Oil (WTI)": {
-      "price": 81.0,
-      "change_pct": -0.07
+      "price": 79.96,
+      "change_pct": -1.33
     },
     "Silver": {
-      "price": 41.89,
-      "change_pct": -0.84
+      "price": 41.99,
+      "change_pct": -0.91
     }
   },
   "crypto": {
     "BTC": {
-      "price": 48062,
-      "change_pct": -3.42
+      "price": 48510,
+      "change_pct": -3.3
     },
     "ETH": {
-      "price": 1533.42,
-      "change_pct": -4.0
+      "price": 1547.07,
+      "change_pct": -3.77
     },
     "SOL": {
-      "price": 58.55,
-      "change_pct": -3.23
+      "price": 59.16,
+      "change_pct": -3.18
     },
     "BNB": {
-      "price": 454.31,
-      "change_pct": -3.37
+      "price": 458.5,
+      "change_pct": -2.75
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba"
+      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island"
     },
     {
       "source": "CNBC",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
+      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+      "title": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better."
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?"
     }
   ]
 }
