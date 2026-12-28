@@ -1,5 +1,5 @@
 {
-  "generated_at": "Sunday, December 27 2026  13:15 PT",
+  "generated_at": "Sunday, December 27 2026  17:28 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3651.5,
-      "change_pct": -0.16
+      "price": 3643.9,
+      "change_pct": -0.08
     },
     "Oil (WTI)": {
-      "price": 80.63,
-      "change_pct": -0.26
+      "price": 79.97,
+      "change_pct": -1.19
     },
     "Silver": {
-      "price": 42.81,
-      "change_pct": 0.8
+      "price": 42.76,
+      "change_pct": 0.02
     }
   },
   "crypto": {
     "BTC": {
-      "price": 49777,
-      "change_pct": 0.83
+      "price": 48982,
+      "change_pct": -0.51
     },
     "ETH": {
-      "price": 1589.48,
-      "change_pct": 0.86
+      "price": 1569.77,
+      "change_pct": -0.55
     },
     "SOL": {
-      "price": 60.47,
-      "change_pct": 0.51
+      "price": 59.58,
+      "change_pct": -0.3
     },
     "BNB": {
-      "price": 468.11,
-      "change_pct": 0.37
+      "price": 463.4,
+      "change_pct": -0.62
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts"
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats"
     },
     {
       "source": "CNBC",
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says"
+      "title": "Trump says he will let export-control bill become law without his signature"
     },
     {
       "source": "MarketWatch",
-      "title": "The stock market hasn\u2019t bottomed yet. Here\u2019s why I\u2019m buying anyway."
+      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
     },
     {
       "source": "MarketWatch",
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart"
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?"
     }
   ]
 }
