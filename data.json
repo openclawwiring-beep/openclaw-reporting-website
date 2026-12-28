@@ -1,6 +1,6 @@
 {
-  "generated_at": "Sunday, December 27 2026  17:28 PT",
-  "market_status": "Friday close \u2014 market closed",
+  "generated_at": "Monday, December 28 2026  00:44 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
       "price": 7430.93,
@@ -21,44 +21,44 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3643.9,
-      "change_pct": -0.08
+      "price": 3611.2,
+      "change_pct": -0.31
     },
     "Oil (WTI)": {
-      "price": 79.97,
-      "change_pct": -1.19
+      "price": 81.0,
+      "change_pct": -0.07
     },
     "Silver": {
-      "price": 42.76,
-      "change_pct": 0.02
+      "price": 41.89,
+      "change_pct": -0.84
     }
   },
   "crypto": {
     "BTC": {
-      "price": 48982,
-      "change_pct": -0.51
+      "price": 48062,
+      "change_pct": -3.42
     },
     "ETH": {
-      "price": 1569.77,
-      "change_pct": -0.55
+      "price": 1533.42,
+      "change_pct": -4.0
     },
     "SOL": {
-      "price": 59.58,
-      "change_pct": -0.3
+      "price": 58.55,
+      "change_pct": -3.23
     },
     "BNB": {
-      "price": 463.4,
-      "change_pct": -0.62
+      "price": 454.31,
+      "change_pct": -3.37
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats"
+      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba"
     },
     {
       "source": "CNBC",
-      "title": "Trump says he will let export-control bill become law without his signature"
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
     },
     {
       "source": "MarketWatch",
