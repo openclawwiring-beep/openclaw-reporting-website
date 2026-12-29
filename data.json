@@ -1,72 +1,72 @@
 {
-  "generated_at": "Tuesday, December 29 2026  02:26 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Tuesday, December 29 2026  10:13 PT",
+  "market_status": "Live \u2014 as of 13:13 ET",
   "stocks": {
     "S&P 500": {
-      "price": 7418.97,
-      "change_pct": -0.16
+      "price": 7388.35,
+      "change_pct": -0.42
     },
     "Nasdaq": {
-      "price": 25090.63,
-      "change_pct": -0.38
+      "price": 24953.53,
+      "change_pct": -0.52
     },
     "Dow Jones": {
-      "price": 50481.92,
-      "change_pct": -0.11
+      "price": 50411.19,
+      "change_pct": -0.14
     },
     "Russell 2000": {
-      "price": 2692.19,
-      "change_pct": -0.34
+      "price": 2683.88,
+      "change_pct": -0.32
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3620.4,
-      "change_pct": 0.05
+      "price": 3563.2,
+      "change_pct": -1.53
     },
     "Oil (WTI)": {
-      "price": 81.06,
-      "change_pct": 0.2
+      "price": 79.26,
+      "change_pct": -2.03
     },
     "Silver": {
-      "price": 42.83,
-      "change_pct": 0.35
+      "price": 41.43,
+      "change_pct": -2.94
     }
   },
   "crypto": {
     "BTC": {
-      "price": 48546,
-      "change_pct": 0.62
+      "price": 48047,
+      "change_pct": -0.97
     },
     "ETH": {
-      "price": 1556.33,
-      "change_pct": 1.4
+      "price": 1533.45,
+      "change_pct": -0.54
     },
     "SOL": {
-      "price": 59.71,
-      "change_pct": 1.83
+      "price": 58.98,
+      "change_pct": -0.16
     },
     "BNB": {
-      "price": 462.01,
-      "change_pct": 1.49
+      "price": 457.01,
+      "change_pct": -0.35
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks"
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
     },
     {
       "source": "CNBC",
-      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island"
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach"
     },
     {
       "source": "MarketWatch",
-      "title": "Taylor Swift\u2019s former Beverly Hills estate, where she wrote \u20181989,\u2019 sells for $6.9 million"
+      "title": "What if there\u2019s no \u2018Santa Claus rally\u2019 again this year? Why investors shouldn\u2019t panic about 2027."
     },
     {
       "source": "MarketWatch",
-      "title": "Singer B\u00f8rns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it"
+      "title": "Want to work less but not ready to retire? Here\u2019s how to make the shift."
     }
   ]
 }
