@@ -1,72 +1,72 @@
 {
-  "generated_at": "Tuesday, December 29 2026  10:13 PT",
-  "market_status": "Live \u2014 as of 13:13 ET",
+  "generated_at": "Tuesday, December 29 2026  15:51 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7388.35,
-      "change_pct": -0.42
+      "price": 7393.4,
+      "change_pct": -0.35
     },
     "Nasdaq": {
-      "price": 24953.53,
-      "change_pct": -0.52
+      "price": 24936.33,
+      "change_pct": -0.59
     },
     "Dow Jones": {
-      "price": 50411.19,
-      "change_pct": -0.14
+      "price": 50455.94,
+      "change_pct": -0.05
     },
     "Russell 2000": {
-      "price": 2683.88,
-      "change_pct": -0.32
+      "price": 2686.33,
+      "change_pct": -0.23
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3563.2,
-      "change_pct": -1.53
+      "price": 3551.4,
+      "change_pct": -1.86
     },
     "Oil (WTI)": {
-      "price": 79.26,
-      "change_pct": -2.03
+      "price": 78.57,
+      "change_pct": -2.88
     },
     "Silver": {
-      "price": 41.43,
-      "change_pct": -2.94
+      "price": 41.24,
+      "change_pct": -3.39
     }
   },
   "crypto": {
     "BTC": {
-      "price": 48047,
-      "change_pct": -0.97
+      "price": 48060,
+      "change_pct": -2.13
     },
     "ETH": {
-      "price": 1533.45,
-      "change_pct": -0.54
+      "price": 1536.41,
+      "change_pct": -2.53
     },
     "SOL": {
-      "price": 58.98,
-      "change_pct": -0.16
+      "price": 59.3,
+      "change_pct": -1.36
     },
     "BNB": {
-      "price": 457.01,
-      "change_pct": -0.35
+      "price": 456.39,
+      "change_pct": -1.48
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
+      "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates"
     },
     {
       "source": "CNBC",
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach"
+      "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans"
     },
     {
       "source": "MarketWatch",
-      "title": "What if there\u2019s no \u2018Santa Claus rally\u2019 again this year? Why investors shouldn\u2019t panic about 2027."
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
     },
     {
       "source": "MarketWatch",
-      "title": "Want to work less but not ready to retire? Here\u2019s how to make the shift."
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?"
     }
   ]
 }
