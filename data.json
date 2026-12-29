@@ -1,54 +1,54 @@
 {
-  "generated_at": "Monday, December 28 2026  11:45 PT",
-  "market_status": "Live \u2014 as of 14:45 ET",
+  "generated_at": "Monday, December 28 2026  18:45 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7418.67,
+      "price": 7418.97,
       "change_pct": -0.16
     },
     "Nasdaq": {
-      "price": 25073.06,
-      "change_pct": -0.45
+      "price": 25090.63,
+      "change_pct": -0.38
     },
     "Dow Jones": {
-      "price": 50520.72,
-      "change_pct": -0.04
+      "price": 50481.92,
+      "change_pct": -0.11
     },
     "Russell 2000": {
-      "price": 2692.77,
-      "change_pct": -0.32
+      "price": 2692.19,
+      "change_pct": -0.34
     }
   },
   "commodities": {
     "Gold": {
-      "price": 3601.3,
-      "change_pct": -0.75
+      "price": 3620.1,
+      "change_pct": -0.23
     },
     "Oil (WTI)": {
-      "price": 79.96,
-      "change_pct": -1.33
+      "price": 80.83,
+      "change_pct": -0.26
     },
     "Silver": {
-      "price": 41.99,
-      "change_pct": -0.91
+      "price": 42.33,
+      "change_pct": -0.11
     }
   },
   "crypto": {
     "BTC": {
-      "price": 48510,
-      "change_pct": -3.3
+      "price": 48946,
+      "change_pct": 0.62
     },
     "ETH": {
-      "price": 1547.07,
-      "change_pct": -3.77
+      "price": 1573.74,
+      "change_pct": 0.8
     },
     "SOL": {
-      "price": 59.16,
-      "change_pct": -3.18
+      "price": 60.01,
+      "change_pct": 1.19
     },
     "BNB": {
-      "price": 458.5,
-      "change_pct": -2.75
+      "price": 462.07,
+      "change_pct": 0.25
     }
   },
   "headlines": [
@@ -58,15 +58,15 @@
     },
     {
       "source": "CNBC",
-      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted"
+      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA"
     },
     {
       "source": "MarketWatch",
-      "title": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better."
+      "title": "We fear our 401(k) will run out \u2014 so why do we treat our paychecks as infinite?"
     },
     {
       "source": "MarketWatch",
-      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?"
+      "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s"
     }
   ]
 }
