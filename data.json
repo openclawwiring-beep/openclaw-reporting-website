@@ -1,72 +1,59 @@
 {
-  "generated_at": "Wednesday, December 30 2026  05:01 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Wednesday, December 30 2026  12:21 PT",
+  "market_status": "Live \u2014 as of 15:21 ET",
   "stocks": {
     "S&P 500": {
-      "price": 7393.4,
-      "change_pct": -0.35
+      "price": 7318.66,
+      "change_pct": -1.01
     },
     "Nasdaq": {
-      "price": 24936.33,
-      "change_pct": -0.59
+      "price": 24668.81,
+      "change_pct": -1.07
     },
     "Dow Jones": {
-      "price": 50455.94,
-      "change_pct": -0.05
+      "price": 49927.9,
+      "change_pct": -1.04
     },
     "Russell 2000": {
-      "price": 2686.33,
-      "change_pct": -0.23
+      "price": 2636.18,
+      "change_pct": -1.86
     }
   },
-  "commodities": {
-    "Gold": {
-      "price": 3539.1,
-      "change_pct": -0.74
-    },
-    "Oil (WTI)": {
-      "price": 76.75,
-      "change_pct": -1.6
-    },
-    "Silver": {
-      "price": 40.97,
-      "change_pct": -0.83
-    }
-  },
+  "commodities": {},
   "crypto": {
     "BTC": {
-      "price": 48635,
-      "change_pct": 0.67
+      "price": 48375,
+      "change_pct": 0.98
     },
     "ETH": {
-      "price": 1576.75,
-      "change_pct": 1.85
+      "price": 1563.24,
+      "change_pct": 2.04
     },
     "SOL": {
-      "price": 60.27,
-      "change_pct": 1.24
+      "price": 58.89,
+      "change_pct": -0.1
     },
     "BNB": {
-      "price": 460.38,
-      "change_pct": 0.24
+      "price": 455.57,
+      "change_pct": -0.35
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028"
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
     },
     {
       "source": "CNBC",
-      "title": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000"
+      "title": "Restaurant bankruptcies hit record high in 2026"
     },
     {
       "source": "MarketWatch",
-      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling"
+      "title": "\u2018I have no financial safety net\u2019: I\u2019m 66, rely on Social Security and have just $500 in savings. What hope do I have?"
     },
     {
       "source": "MarketWatch",
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
+      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says"
     }
   ]
 }
