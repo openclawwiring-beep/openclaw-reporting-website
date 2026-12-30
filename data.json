@@ -1,5 +1,5 @@
 {
-  "generated_at": "Tuesday, December 29 2026  21:00 PT",
+  "generated_at": "Wednesday, December 30 2026  05:01 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -21,52 +21,52 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3564.5,
-      "change_pct": -1.5
+      "price": 3539.1,
+      "change_pct": -0.74
     },
     "Oil (WTI)": {
-      "price": 77.93,
-      "change_pct": -3.67
+      "price": 76.75,
+      "change_pct": -1.6
     },
     "Silver": {
-      "price": 41.29,
-      "change_pct": -3.27
+      "price": 40.97,
+      "change_pct": -0.83
     }
   },
   "crypto": {
     "BTC": {
-      "price": 47886,
-      "change_pct": -2.53
+      "price": 48635,
+      "change_pct": 0.67
     },
     "ETH": {
-      "price": 1542.62,
-      "change_pct": -2.33
+      "price": 1576.75,
+      "change_pct": 1.85
     },
     "SOL": {
-      "price": 59.07,
-      "change_pct": -1.76
+      "price": 60.27,
+      "change_pct": 1.24
     },
     "BNB": {
-      "price": 454.95,
-      "change_pct": -1.71
+      "price": 460.38,
+      "change_pct": 0.24
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes"
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028"
     },
     {
       "source": "CNBC",
-      "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch"
+      "title": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000"
     },
     {
       "source": "MarketWatch",
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?"
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling"
     },
     {
       "source": "MarketWatch",
-      "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025"
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
     }
   ]
 }
