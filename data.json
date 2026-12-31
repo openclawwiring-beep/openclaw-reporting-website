@@ -1,5 +1,5 @@
 {
-  "generated_at": "Wednesday, December 30 2026  17:13 PT",
+  "generated_at": "Thursday, December 31 2026  00:20 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -15,45 +15,45 @@
       "change_pct": -0.97
     },
     "Russell 2000": {
-      "price": 2645.17,
+      "price": 2645.18,
       "change_pct": -1.52
     }
   },
   "commodities": {},
   "crypto": {
     "BTC": {
-      "price": 51454,
-      "change_pct": 7.15
+      "price": 51027,
+      "change_pct": 5.03
     },
     "ETH": {
-      "price": 1647.82,
-      "change_pct": 7.35
+      "price": 1637.27,
+      "change_pct": 4.07
     },
     "SOL": {
-      "price": 61.71,
-      "change_pct": 4.19
+      "price": 60.76,
+      "change_pct": 1.13
     },
     "BNB": {
-      "price": 473.97,
-      "change_pct": 3.98
+      "price": 474.55,
+      "change_pct": 3.29
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
+      "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates"
     },
     {
       "source": "CNBC",
-      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis"
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
     },
     {
       "source": "MarketWatch",
-      "title": "Kering CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way"
+      "title": "Is the stock market open on New Year\u2019s Eve and New Year\u2019s Day?"
     },
     {
       "source": "MarketWatch",
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the \u2018tip of the iceberg\u2019"
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?"
     }
   ]
 }
