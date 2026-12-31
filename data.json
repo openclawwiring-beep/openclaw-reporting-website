@@ -1,59 +1,59 @@
 {
-  "generated_at": "Wednesday, December 30 2026  12:21 PT",
-  "market_status": "Live \u2014 as of 15:21 ET",
+  "generated_at": "Wednesday, December 30 2026  17:13 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7318.66,
-      "change_pct": -1.01
+      "price": 7331.44,
+      "change_pct": -0.84
     },
     "Nasdaq": {
-      "price": 24668.81,
-      "change_pct": -1.07
+      "price": 24729.82,
+      "change_pct": -0.83
     },
     "Dow Jones": {
-      "price": 49927.9,
-      "change_pct": -1.04
+      "price": 49962.51,
+      "change_pct": -0.97
     },
     "Russell 2000": {
-      "price": 2636.18,
-      "change_pct": -1.86
+      "price": 2645.17,
+      "change_pct": -1.52
     }
   },
   "commodities": {},
   "crypto": {
     "BTC": {
-      "price": 48375,
-      "change_pct": 0.98
+      "price": 51454,
+      "change_pct": 7.15
     },
     "ETH": {
-      "price": 1563.24,
-      "change_pct": 2.04
+      "price": 1647.82,
+      "change_pct": 7.35
     },
     "SOL": {
-      "price": 58.89,
-      "change_pct": -0.1
+      "price": 61.71,
+      "change_pct": 4.19
     },
     "BNB": {
-      "price": 455.57,
-      "change_pct": -0.35
+      "price": 473.97,
+      "change_pct": 3.98
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
+      "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
     },
     {
       "source": "CNBC",
-      "title": "Restaurant bankruptcies hit record high in 2026"
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis"
     },
     {
       "source": "MarketWatch",
-      "title": "\u2018I have no financial safety net\u2019: I\u2019m 66, rely on Social Security and have just $500 in savings. What hope do I have?"
+      "title": "Kering CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way"
     },
     {
       "source": "MarketWatch",
-      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says"
+      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the \u2018tip of the iceberg\u2019"
     }
   ]
 }
