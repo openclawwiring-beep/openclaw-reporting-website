@@ -1,59 +1,59 @@
 {
-  "generated_at": "Thursday, December 31 2026  08:38 PT",
-  "market_status": "Live \u2014 as of 11:38 ET",
+  "generated_at": "Thursday, December 31 2026  14:28 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
-      "price": 7242.07,
-      "change_pct": -1.22
+      "price": 7265.61,
+      "change_pct": -0.9
     },
     "Nasdaq": {
-      "price": 24365.75,
-      "change_pct": -1.46
+      "price": 24493.17,
+      "change_pct": -0.95
     },
     "Dow Jones": {
-      "price": 49398.01,
-      "change_pct": -1.13
+      "price": 49520.78,
+      "change_pct": -0.88
     },
     "Russell 2000": {
-      "price": 2612.12,
-      "change_pct": -1.26
+      "price": 2621.44,
+      "change_pct": -0.91
     }
   },
   "commodities": {},
   "crypto": {
     "BTC": {
-      "price": 49334,
-      "change_pct": 1.16
+      "price": 49607,
+      "change_pct": -0.15
     },
     "ETH": {
-      "price": 1588.67,
-      "change_pct": 0.91
+      "price": 1606.46,
+      "change_pct": 1.22
     },
     "SOL": {
-      "price": 59.24,
-      "change_pct": -0.65
+      "price": 60.36,
+      "change_pct": 0.57
     },
     "BNB": {
-      "price": 461.2,
-      "change_pct": 0.42
+      "price": 464.18,
+      "change_pct": 0.28
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product"
+      "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
     },
     {
       "source": "CNBC",
-      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
     },
     {
       "source": "MarketWatch",
-      "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There\u2019s good news and bad news."
+      "title": "Social Security\u2019s future, Dolly Parton\u2019s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026"
     },
     {
       "source": "MarketWatch",
-      "title": "Gucci parent CEO\u2019s leaked remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way"
+      "title": "Nvidia\u2019s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback."
     }
   ]
 }
