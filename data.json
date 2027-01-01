@@ -1,6 +1,6 @@
 {
-  "generated_at": "Friday, January 01 2027  03:38 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Friday, January 01 2027  11:28 PT",
+  "market_status": "Live \u2014 as of 14:28 ET",
   "stocks": {
     "S&P 500": {
       "price": 7265.61,
@@ -22,38 +22,38 @@
   "commodities": {},
   "crypto": {
     "BTC": {
-      "price": 49486,
-      "change_pct": -3.09
+      "price": 49043,
+      "change_pct": -0.3
     },
     "ETH": {
-      "price": 1613.99,
-      "change_pct": -1.64
+      "price": 1611.41,
+      "change_pct": 1.85
     },
     "SOL": {
       "price": 60.72,
-      "change_pct": -0.76
+      "change_pct": 2.36
     },
     "BNB": {
-      "price": 463.01,
-      "change_pct": -2.36
+      "price": 463.37,
+      "change_pct": 0.51
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Trump hikes Canada auto tariffs to 35%"
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
     },
     {
       "source": "CNBC",
-      "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027"
+      "title": "Trump hikes Canada auto tariffs to 35%"
     },
     {
       "source": "MarketWatch",
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling"
     },
     {
       "source": "MarketWatch",
-      "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s"
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
     }
   ]
 }
