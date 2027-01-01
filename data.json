@@ -1,5 +1,5 @@
 {
-  "generated_at": "Thursday, December 31 2026  19:05 PT",
+  "generated_at": "Friday, January 01 2027  03:38 PT",
   "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -22,20 +22,20 @@
   "commodities": {},
   "crypto": {
     "BTC": {
-      "price": 49333,
-      "change_pct": -2.87
+      "price": 49486,
+      "change_pct": -3.09
     },
     "ETH": {
-      "price": 1594.4,
-      "change_pct": -2.94
+      "price": 1613.99,
+      "change_pct": -1.64
     },
     "SOL": {
-      "price": 60.13,
-      "change_pct": -1.83
+      "price": 60.72,
+      "change_pct": -0.76
     },
     "BNB": {
-      "price": 464.8,
-      "change_pct": -1.62
+      "price": 463.01,
+      "change_pct": -2.36
     }
   },
   "headlines": [
@@ -45,7 +45,7 @@
     },
     {
       "source": "CNBC",
-      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
+      "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027"
     },
     {
       "source": "MarketWatch",
