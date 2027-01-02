@@ -1,6 +1,6 @@
 {
-  "generated_at": "Friday, January 01 2027  11:28 PT",
-  "market_status": "Live \u2014 as of 14:28 ET",
+  "generated_at": "Friday, January 01 2027  16:53 PT",
+  "market_status": "Prior close \u2014 market closed",
   "stocks": {
     "S&P 500": {
       "price": 7265.61,
@@ -22,38 +22,38 @@
   "commodities": {},
   "crypto": {
     "BTC": {
-      "price": 49043,
-      "change_pct": -0.3
+      "price": 46821,
+      "change_pct": -4.78
     },
     "ETH": {
-      "price": 1611.41,
-      "change_pct": 1.85
+      "price": 1535.02,
+      "change_pct": -3.64
     },
     "SOL": {
-      "price": 60.72,
-      "change_pct": 2.36
+      "price": 57.53,
+      "change_pct": -3.88
     },
     "BNB": {
-      "price": 463.37,
-      "change_pct": 0.51
+      "price": 444.84,
+      "change_pct": -3.82
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+      "title": "Trump says the U.S. has launched airstrikes against Iran"
     },
     {
       "source": "CNBC",
-      "title": "Trump hikes Canada auto tariffs to 35%"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling"
+      "title": "JetBlue flight lands in Florida with nose gear up"
     },
     {
       "source": "MarketWatch",
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling"
     }
   ]
 }
