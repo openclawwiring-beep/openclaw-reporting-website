@@ -1,5 +1,5 @@
 {
-  "generated_at": "Friday, January 01 2027  23:30 PT",
+  "generated_at": "Saturday, January 02 2027  07:05 PT",
   "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
@@ -22,20 +22,20 @@
   "commodities": {},
   "crypto": {
     "BTC": {
-      "price": 46951,
-      "change_pct": -4.72
+      "price": 46791,
+      "change_pct": -4.5
     },
     "ETH": {
-      "price": 1527.76,
-      "change_pct": -4.35
+      "price": 1511.72,
+      "change_pct": -6.17
     },
     "SOL": {
-      "price": 57.55,
-      "change_pct": -4.18
+      "price": 57.14,
+      "change_pct": -5.54
     },
     "BNB": {
-      "price": 446.53,
-      "change_pct": -3.23
+      "price": 445.38,
+      "change_pct": -3.56
     }
   },
   "headlines": [
@@ -45,15 +45,15 @@
     },
     {
       "source": "CNBC",
-      "title": "JetBlue flight lands in Florida with nose gear up"
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes"
     },
     {
       "source": "MarketWatch",
-      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran"
+      "title": "Social Security\u2019s future, Dolly Parton\u2019s estate and college kids moving into retirement communities: These were the most popular retirement stories of 2026"
     },
     {
       "source": "MarketWatch",
-      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?"
     }
   ]
 }
