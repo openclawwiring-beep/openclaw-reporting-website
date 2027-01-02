@@ -1,6 +1,6 @@
 {
-  "generated_at": "Friday, January 01 2027  16:53 PT",
-  "market_status": "Prior close \u2014 market closed",
+  "generated_at": "Friday, January 01 2027  23:30 PT",
+  "market_status": "Friday close \u2014 market closed",
   "stocks": {
     "S&P 500": {
       "price": 7265.61,
@@ -22,26 +22,26 @@
   "commodities": {},
   "crypto": {
     "BTC": {
-      "price": 46821,
-      "change_pct": -4.78
+      "price": 46951,
+      "change_pct": -4.72
     },
     "ETH": {
-      "price": 1535.02,
-      "change_pct": -3.64
+      "price": 1527.76,
+      "change_pct": -4.35
     },
     "SOL": {
-      "price": 57.53,
-      "change_pct": -3.88
+      "price": 57.55,
+      "change_pct": -4.18
     },
     "BNB": {
-      "price": 444.84,
-      "change_pct": -3.82
+      "price": 446.53,
+      "change_pct": -3.23
     }
   },
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Trump says the U.S. has launched airstrikes against Iran"
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
     },
     {
       "source": "CNBC",
@@ -49,11 +49,11 @@
     },
     {
       "source": "MarketWatch",
-      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran"
     },
     {
       "source": "MarketWatch",
-      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling"
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
     }
   ]
 }
